@@ -1,0 +1,1532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nāṭyaśāstra &amp; the 108 Karaṇas — Part III: Psychological / EQ Framework</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg-void:#160608; --bg-panel:#1f0a0d; --bg-panel-2:#2a0e12;
+    --crimson:#7a1620; --crimson-bright:#a3222e; --gold:#c9a24a; --gold-bright:#e6c878;
+    --parchment:#ece1cc; --parchment-dim:#c9bda6; --ink:#efe6d4;
+    --tag-classical:#5b8c5a; --tag-modern:#4a7ba6; --tag-synth:#a66b4a; --line:#3a1519;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0; background:radial-gradient(ellipse at top, #250b0f 0%, var(--bg-void) 55%); color:var(--ink); font-family:'EB Garamond', serif; font-size:19px; line-height:1.75;}
+  header.masthead{padding:64px 24px 40px; text-align:center; border-bottom:1px solid var(--line); background:linear-gradient(180deg, rgba(122,22,32,.18), transparent);}
+  header.masthead .eyebrow{font-family:'Cinzel', serif; letter-spacing:.28em; font-size:13px; color:var(--gold); text-transform:uppercase;}
+  header.masthead h1{font-family:'Cinzel', serif; font-weight:700; font-size:clamp(28px,4vw,46px); color:var(--gold-bright); margin:18px auto 10px; max-width:920px; line-height:1.25;}
+  header.masthead h2{font-style:italic; font-weight:400; color:var(--parchment-dim); font-size:20px; max-width:780px; margin:0 auto;}
+  nav.series-nav{display:flex; flex-wrap:wrap; justify-content:center; gap:10px; padding:26px 16px; background:var(--bg-panel); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:50;}
+  nav.series-nav a{font-family:'Cinzel', serif; font-size:12.5px; letter-spacing:.05em; text-decoration:none; color:var(--parchment-dim); border:1px solid var(--line); padding:8px 14px; border-radius:3px; background:var(--bg-panel-2); white-space:nowrap;}
+  nav.series-nav a.current{color:var(--bg-void); background:var(--gold-bright); border-color:var(--gold-bright); font-weight:600;}
+  main{max-width:880px; margin:0 auto; padding:50px 24px 120px;}
+  .lede{font-size:21px; color:var(--parchment); border-left:3px solid var(--crimson-bright); padding-left:22px; margin:0 0 46px;}
+  section.module{margin-bottom:64px; scroll-margin-top:90px;}
+  section.module h2{font-family:'Cinzel', serif; color:var(--gold-bright); font-size:26px; border-bottom:1px solid var(--line); padding-bottom:14px; margin-bottom:26px; display:flex; align-items:baseline; gap:12px;}
+  section.module h2 .num{font-size:15px; color:var(--crimson-bright); font-weight:700;}
+  section.module h3{font-family:'Cinzel', serif; color:var(--parchment); font-size:19px; margin:34px 0 14px; letter-spacing:.02em;}
+  p{margin:0 0 18px;}
+  .tag{display:inline-block; font-family:'Cinzel', serif; font-size:10.5px; letter-spacing:.05em; text-transform:uppercase; padding:3px 9px; border-radius:2px; margin:0 6px 10px 0; color:#0f0f0f;}
+  .tag.classical{background:var(--tag-classical); color:#eafbe8;}
+  .tag.modern{background:var(--tag-modern); color:#e8f2fb;}
+  .tag.synthesis{background:var(--tag-synth); color:#fbeee5;}
+  .rq-box{background:var(--bg-panel-2); border:1px solid var(--crimson); border-radius:4px; padding:22px 26px; margin:22px 0;}
+  .rq-box .rq-id{font-family:'Cinzel', serif; color:var(--gold-bright); font-size:14px; letter-spacing:.08em; margin-bottom:8px;}
+  .rq-box p{margin-bottom:10px; font-size:18px;}
+  .rq-box .rq-status{font-size:14px; color:var(--parchment-dim); font-style:italic;}
+  table.compare{width:100%; border-collapse:collapse; margin:24px 0; font-size:17px;}
+  table.compare th, table.compare td{border:1px solid var(--line); padding:12px 14px; text-align:left; vertical-align:top;}
+  table.compare th{background:var(--bg-panel-2); color:var(--gold); font-family:'Cinzel', serif; font-size:13px; letter-spacing:.04em;}
+  ol.plain{padding-left:24px;} ol.plain li{margin-bottom:10px;}
+  footer.notes{max-width:880px; margin:0 auto; padding:40px 24px 100px; border-top:1px solid var(--line);}
+  footer.notes h2{font-family:'Cinzel', serif; color:var(--gold-bright); font-size:22px;}
+  footer.notes ol{padding-left:22px; font-size:16px; color:var(--parchment-dim);}
+  footer.notes li{margin-bottom:12px;}
+  .callout{background:linear-gradient(135deg, rgba(122,22,32,.15), rgba(201,162,74,.06)); border:1px solid var(--gold); border-radius:4px; padding:22px 26px; margin:26px 0; font-size:18px;}
+  .callout .label{font-family:'Cinzel', serif; color:var(--gold-bright); font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; margin-bottom:8px;}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="eyebrow">Cultural Musings · Series Extension · 108 Karaṇas / VAK</div>
+  <h1>Nāṭyaśāstra and the 108 Karaṇas: The Psychological and Emotional-Intelligence Framework</h1>
+  <h2>Part III — Fifteen Non-Overlapping Tests of the Karaṇa-Rasa Claim Against Modern Psychological and Medical Science</h2>
+</header>
+
+<nav class="series-nav">
+  <a href="#">I · Doctrinal / Textual</a>
+  <a href="#">II · Historical Transmission</a>
+  <a href="#" class="current">III · Psychological / EQ Framework</a>
+  <a href="#">IV · Neuroscientific / Somatic</a>
+  <a href="#">V · Educational / Pedagogical Loss</a>
+  <a href="#">VI · Epistemic Access Barrier</a>
+</nav>
+
+<main>
+
+<p class="lede">
+Part I secured, on textual grounds, four load-bearing doctrinal claims about the Nāṭyaśāstra's theory of
+emotion and its transmission. Part II showed that the institutional history carrying those claims forward
+was never a single channel but at least fifteen distinct, independently pressured transmission processes.
+Part III now does the comparison Part I's own discipline (Section 7.1: "premature equivalence") deferred:
+it holds each classical construct up against a specific, named body of modern psychological and medical
+science, asks what that science actually establishes, and states plainly where the comparison holds, where
+it only partially holds, and where it does not hold at all. This module is organized by fifteen distinct
+psychological and medical-science literatures rather than by classical section, so that a reader can trace
+exactly which modern discipline is doing the evidentiary work in each case, rather than encountering one
+diffuse "psychology says" argument repeated under different headings.
+</p>
+
+<div class="callout">
+  <div class="label">Why this module does not re-litigate Part I's Appendix D1/D2/D10</div>
+  Part I's nine-domain and tenth-domain appendices already surveyed neuroscience, clinical psychology, and
+  medicine at a breadth-first, survey level, flagging RQ31&ndash;RQ60 as open questions. This module is not
+  a repetition of that survey; it is the deeper, EQ-literature-specific engagement that appendix explicitly
+  deferred to "Part III" in its own text. Concretely, this means: Gross's process model, standardized-patient
+  medical education, and interoceptive prediction, already treated there, are not re-argued here except
+  where a genuinely new angle (DBT's specific skill modules in Section 9; medical-education empathy erosion,
+  not curriculum design, in Section 15) requires brief contact with previously touched material. Readers
+  wanting the neuroscience-specific and physics-specific material should consult Part I's appendix and the
+  forthcoming Part IV; this module's job is the EQ and clinical-psychometric literature specifically.
+</div>
+
+<section class="module" id="p1">
+  <h2><span class="num">01</span> The Ability Model: Mayer-Salovey-Caruso's Four Branches Against the Rasa-Sūtra's Three-Part Architecture</h2>
+  <p>
+    John Mayer and Peter Salovey's original 1990 ability model of emotional intelligence, later refined with
+    David Caruso into the four-branch structure most widely cited in the psychometric literature — perceiving
+    emotion, using emotion to facilitate thought, understanding emotion, and managing emotion — treats
+    emotional intelligence as a genuine cognitive ability, measurable by performance on tasks with objectively
+    scoreable correct answers (most fully operationalized in the Mayer-Salovey-Caruso Emotional Intelligence
+    Test, MSCEIT, discussed further in Section 5), rather than as a personality trait or a self-reported
+    disposition. This is <span class="tag modern">Modern Scholarship</span>, and its four-branch structure
+    invites a direct, branch-by-branch comparison against Part I's rasa-sūtra architecture (vibhāva-anubhāva-
+    vyabhicāribhāva-saṃyoga, Section 2 of the doctrinal module) that this section undertakes explicitly,
+    rather than gesturing at a loose family resemblance the way some popular comparative writing does.
+  </p>
+  <p>
+    Branch one, perceiving emotion (accurately identifying emotion in faces, voices, and other stimuli), maps
+    most directly onto the anubhāva side of Bharata's architecture — the visible, physical consequent of
+    emotion a spectator must correctly read. Branch two, using emotion to facilitate thought, has no clean
+    single-term equivalent in the rasa-sūtra's own vocabulary, though it resonates with the broader manas/
+    buddhi dual-process discussion (Part I, Section 6.1): the ability model's claim that emotional information
+    can be recruited to improve reasoning and prioritization is a functional claim the Nāṭyaśāstra's own
+    text does not make explicitly about spectators, though it is arguably implicit in the performer's own
+    manas-buddhi coordination requirement. Branch three, understanding emotion (comprehending emotional
+    language, causal relationships between emotions, and how emotions combine and transition), maps most
+    precisely onto the entire vibhāva-vyabhicāribhāva apparatus — a componential theory of what causes an
+    emotion and how transitory states color and complicate a dominant one is, structurally, exactly what
+    "understanding emotion" as a scoreable ability would require a test-taker to demonstrate. Branch four,
+    managing emotion, maps onto the doṣa/guṇa calibration framework (Part I, Section 6.3) more precisely than
+    onto any single rasa-sūtra term, since regulation of one's own or another's affective state toward an
+    adaptive outcome is closer to the doṣa framework's calibration concern than to the more descriptive
+    rasa-sūtra itself.
+  </p>
+  <h3>1.1 Where the Mapping Breaks Down, Stated Directly</h3>
+  <p>
+    The mapping above should not be mistaken for equivalence, and this section states the break-point
+    explicitly rather than letting the structural parallel imply more than it earns. The ability model is a
+    theory of an individual's general cognitive capacity, portable across any emotional stimulus encountered
+    in ordinary life; the rasa-sūtra is a theory of a specific, bounded, art-mediated communicative event
+    between a trained performer and a spectator under aesthetic-distance conditions (sādhāraṇīkaraṇa, Part I
+    Section 3.1). A person could score highly on all four MSCEIT branches without ever having encountered
+    rasa theory, karaṇa vocabulary, or any aesthetic tradition whatsoever, because the ability model's
+    referent stimuli are ordinary-life faces, scenarios, and emotional vignettes, not staged dramatic
+    performance. The comparison this section defends is narrower and more defensible: the four-branch
+    structure offers a modern, empirically validated vocabulary for naming what kind of cognitive competence
+    the rasa-sūtra's componential theory would, if it functioned as a general theory of emotional cognition
+    rather than a purely dramaturgical one, need to correspond to — a test of RQ02 from Part I's register,
+    not a confirmation of it.
+  </p>
+  <table class="compare">
+    <tr><th>MSCEIT branch</th><th>Nearest rasa-sūtra construct</th><th>Fit</th></tr>
+    <tr><td>Perceiving emotion</td><td>Anubhāva (visible consequent)</td><td>Close structural fit</td></tr>
+    <tr><td>Facilitating thought</td><td>Manas/buddhi coordination (performer-side only)</td><td>Partial, asymmetric fit</td></tr>
+    <tr><td>Understanding emotion</td><td>Vibhāva + vyabhicāribhāva componentiality</td><td>Close structural fit</td></tr>
+    <tr><td>Managing emotion</td><td>Doṣa/guṇa calibration</td><td>Moderate fit, different referent (self vs. audience)</td></tr>
+  </table>
+  <span class="tag synthesis">AI Synthesis — the mapping table; each individual construct is independently Classical Attested (Part I) or Modern Scholarship (Mayer-Salovey-Caruso) as cited</span>
+  <div class="rq-box">
+    <div class="rq-id">RQ I01</div>
+    <p>
+      Would a modified MSCEIT-style task battery, built using karaṇa-based visual and kinetic stimuli
+      instead of the instrument's standard photographic and scenario stimuli, produce scores that correlate
+      with standard MSCEIT performance in a population with no dance training — testing whether "perceiving
+      emotion" as a general ability transfers to a stylized, karaṇa-specific stimulus set, or whether
+      karaṇa-stimulus perception requires trained, sahṛdaya-specific competence the general MSCEIT ability
+      does not capture?
+    </p>
+    <div class="rq-status">Open. Would require constructing and validating an entirely new stimulus set, a
+    substantial psychometric development project in its own right before any correlational study could run.</div>
+  </div>
+</section>
+
+<section class="module" id="p2">
+  <h2><span class="num">02</span> The Mixed Model: Goleman's Competencies and the Doṣa/Guṇa System as a Historical Competency Framework</h2>
+  <p>
+    Daniel Goleman's popularized mixed model of emotional intelligence, developed substantially for a general
+    and organizational-psychology audience rather than as a strict psychometric ability model, organizes EQ
+    into competencies including self-awareness, self-regulation, motivation, empathy, and social skill,
+    combining genuine cognitive-ability elements with personality-trait and motivational elements the
+    Mayer-Salovey-Caruso ability model deliberately excludes. This is <span class="tag modern">Modern
+    Scholarship</span> in the sense that Goleman's framework draws on and popularizes a real underlying
+    research literature, though the mixed model itself has drawn sustained academic criticism (from, among
+    others, the ability-model theorists themselves) for conceptual looseness and for combining constructs
+    that arguably should be measured and validated separately.
+  </p>
+  <p>
+    Part I's Section 6.3 already established the doṣa (fault) and guṇa (positive quality) taxonomy as
+    textual evidence that Bharata's system functioned as a genuine competency-diagnostic framework — naming
+    specific calibration failures (overacting, underacting) alongside specific positive qualities, in a
+    manner this section now argues maps onto Goleman's competency-framework structure considerably more
+    naturally than onto the stricter ability-model structure discussed in Section 1, precisely because both
+    the doṣa/guṇa system and Goleman's mixed model are pedagogical-diagnostic frameworks aimed at identifying
+    and correcting practitioner performance, rather than psychometric instruments aimed at measuring a
+    general population's baseline ability level. Goleman's self-regulation competency in particular maps
+    closely onto the doṣa system's calibration-fault concern (Part I, RQ11), and Goleman's empathy competency
+    maps onto the sahṛdaya's receptive requirement (Part I, Section 3) in a way that, again, should be read
+    as a structural-parallel test rather than an established equivalence.
+  </p>
+  <h3>2.1 The Specific Critique of Goleman's Model, and Why It Matters for This Comparison</h3>
+  <p>
+    Academic critics of the mixed model (including some ability-model theorists) argue that Goleman's
+    competencies are not clearly distinguished from existing, already-validated personality constructs (the
+    Big Five personality traits in particular), raising the concern that "emotional intelligence" in the
+    mixed-model sense risks becoming a repackaging of established trait psychology under new branding rather
+    than a genuinely novel construct. This critique bears directly on how this section's doṣa/Goleman
+    comparison should be qualified: if Goleman's competencies are themselves conceptually under-differentiated
+    from prior personality constructs, then a structural parallel between the doṣa system and Goleman's
+    competencies inherits that same under-differentiation problem, and this section's comparison should be
+    read as identifying a resemblance between two pedagogically-oriented, practically-applied competency
+    frameworks, not as validating either framework's scientific precision by reference to the other.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I02</div>
+    <p>
+      Does the doṣa/guṇa taxonomy, when operationalized as a rating instrument and administered alongside
+      a standard Big Five personality inventory to a population of performing artists, show discriminant
+      validity from existing personality traits (i.e., does it measure something the Big Five does not
+      already capture), addressing for the classical framework the same conceptual-differentiation critique
+      leveled at Goleman's mixed model?
+    </p>
+    <div class="rq-status">Open. A concrete, executable psychometric validation study; would require
+    developing a doṣa/guṇa rating instrument as a necessary preliminary step, not yet undertaken.</div>
+  </div>
+</section>
+
+<section class="module" id="p3">
+  <h2><span class="num">03</span> Bar-On's Emotional-Social Intelligence Model and the Sahṛdaya's Social-Reception Requirement</h2>
+  <p>
+    Reuven Bar-On's emotional-social intelligence (ESI) model, developed independently of and roughly
+    contemporaneously with Mayer and Salovey's ability model, defines EQ as a cross-section of interrelated
+    emotional and social competencies affecting how effectively a person understands and expresses
+    themselves, understands others, and copes with daily demands, operationalized in the widely used EQ-i
+    (Emotional Quotient Inventory) and its revised EQ-i 2.0. Unlike the ability model's exclusive focus on
+    cognitive performance, Bar-On's framework explicitly foregrounds interpersonal and social functioning as
+    a core rather than peripheral component — a structural emphasis this section argues maps more directly
+    onto Part I's sahṛdaya doctrine (Section 3) than either the ability model (Section 1) or the mixed model
+    (Section 2) does, because the sahṛdaya's defining feature is precisely social-receptive competence: the
+    capacity to receive and complete another's emotional communication within a specific interpersonal
+    (performer-spectator) relationship, not merely to perceive or regulate emotion in a general, non-relational
+    sense.
+  </p>
+  <p>
+    Bar-On's model's interpersonal subscale specifically (empathy, social responsibility, interpersonal
+    relationship) offers a modern psychometric vocabulary for what Part I's Section 3 called the sahṛdaya's
+    "two-body problem" — rasa as something completed only in relationship, not in isolation. This section's
+    comparison is offered as <span class="tag synthesis">AI Synthesis</span> bridging Bar-On's interpersonal
+    subscale structure to the sahṛdaya doctrine's relational emphasis; the EQ-i instrument itself and its
+    psychometric validation are <span class="tag modern">Modern Scholarship</span>.
+  </p>
+  <h3>3.1 A Documented Limitation of Self-Report Models Applied to This Comparison</h3>
+  <p>
+    Bar-On's model, like several trait-based EQ frameworks discussed further in Section 4, relies
+    substantially on self-report measurement — a person rating their own perceived interpersonal competence
+    — which carries the well-documented general limitation that self-report EQ measures correlate more
+    strongly with self-perception and general life satisfaction than with independently observed or tested
+    performance, a critique raised repeatedly in the psychometric literature comparing self-report to
+    ability-model (performance-based) EQ measures. Applied to this section's sahṛdaya comparison, this
+    limitation matters directly: sahṛdaya-hood, as Part I's Section 3 describes it, is not a matter of a
+    spectator's self-assessed sensitivity but of an actual, completed reception event verifiable (in
+    principle) by whether camatkāra — aesthetic relish — actually occurred, which is closer in structure to
+    a performance-based ability measure than to a self-report trait measure, meaning Bar-On's specific
+    self-report methodology, however conceptually resonant with the sahṛdaya's interpersonal emphasis, is
+    methodologically less well suited to actually testing sahṛdaya-hood than a performance-based instrument
+    would be.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I03</div>
+    <p>
+      Would EQ-i 2.0 interpersonal-subscale scores predict, in a controlled study, which spectators
+      self-report experiencing camatkāra during a live karaṇa-based performance, and if the correlation is
+      weak (consistent with the general self-report/performance-measure divergence documented in the
+      broader EQ literature), would a performance-based measure of sahṛdaya-hood need to be developed from
+      scratch rather than borrowed from any existing EQ instrument?
+    </p>
+    <div class="rq-status">Open. Connects directly to Part I's RQ34, which already flagged the absence of a
+    validated "rasa reception" measure; this question specifies EQ-i as one candidate proxy instrument
+    worth testing before concluding a wholly new instrument is required.</div>
+  </div>
+</section>
+
+<section class="module" id="p4">
+  <h2><span class="num">04</span> Trait EI Versus Ability EI: Reframing RQ12's Elite-Contingency Problem as a Psychometric Debate</h2>
+  <p>
+    K. V. Petrides' trait emotional intelligence framework makes explicit a distinction the preceding three
+    sections have already gestured toward without formally naming: trait EI (measured via instruments such
+    as the Trait Emotional Intelligence Questionnaire, TEIQue) concerns a person's self-perceived emotional
+    dispositions, situated within the broader personality-trait hierarchy and measurable only by self-report
+    in principle, while ability EI (Section 1's MSCEIT-style model) concerns maximal-performance cognitive
+    ability, measurable by tasks with objectively correct answers. Petrides argues these are not simply two
+    measurement methods for one underlying construct but two conceptually distinct constructs that happen to
+    share a name, a position that has become fairly widely accepted within the specialist psychometric
+    literature even where popular usage continues to conflate them.
+  </p>
+  <p>
+    Part I's RQ12 raised, and left explicitly unresolved, a tension between the fifth-Veda's universal-address
+    claim and the sahṛdaya's apparently elite-contingent completion mechanism — is sahṛdaya-hood something
+    every human carries a baseline capacity for, or is it a cultivated, unevenly distributed elite trait?
+    The trait/ability EI distinction offers this question a considerably sharper modern vocabulary than Part
+    I's Section D2.3 trait-state framing already began developing: if sahṛdaya-hood is best modeled as an
+    ability (a performable, trainable competence any person could in principle develop to high performance
+    given adequate practice, the way ability-EI theorists treat emotion-perception skill), RQ12's tension
+    softens considerably, since ability, unlike trait, is explicitly understood in this literature as
+    substantially trainable rather than fixed. If sahṛdaya-hood is better modeled as a trait (a stable
+    disposition closer to personality, less amenable to training and more evenly or unevenly distributed by
+    early developmental and temperamental factors largely outside a person's control), RQ12's tension
+    sharpens, since it would imply the fifth-Veda's universal-address ambition (Part I, Section 1) was, from
+    the doctrine's own internal logic, always going to be constrained by however trait-like emotional
+    receptivity happens to be distributed across a population regardless of training access.
+  </p>
+  <h3>4.1 Why the Existing Literature Does Not Yet Resolve This for Sahṛdaya-Hood Specifically</h3>
+  <p>
+    Neither trait nor ability EI research has, to this module's knowledge, been applied to aesthetic
+    reception specifically — both literatures concern ordinary-life emotional competence (workplace
+    performance, relationship functioning, general wellbeing), not the specialized, art-mediated receptive
+    competence the sahṛdaya doctrine describes. This section therefore cannot resolve RQ12 by direct
+    borrowing from either literature; what it can do, and does here as <span class="tag synthesis">AI
+    Synthesis</span>, is reframe RQ12 in terms precise enough to be tested with existing psychometric
+    methodology once a validated aesthetic-reception measure exists (the same gap RQ34 and RQ I03 above
+    already identify): does sahṛdaya-hood behave, empirically, more like a trainable ability (improving
+    substantially and predictably with structured practice, the pattern ability-EI research documents for
+    emotion-perception skill generally) or more like a stable trait (showing high test-retest consistency
+    and limited responsiveness to training, the pattern trait-EI research documents for dispositional
+    empathy)? This is an empirical question with a determinate methodology once the missing instrument is
+    built, not a question requiring further philosophical argument.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I04</div>
+    <p>
+      In the longitudinal karaṇa/rasa literacy training study already proposed in Part I's RQ34, would
+      sahṛdaya-reception scores show a training-responsiveness profile closer to documented ability-EI
+      trainability curves or to documented trait-EI stability curves, and would this differ systematically
+      by participants' baseline trait-empathy scores in a way that would let this module finally resolve
+      RQ12 empirically rather than leaving it as an open textual-interpretive tension?
+    </p>
+    <div class="rq-status">Open. The single most direct empirical resolution path for RQ12 identified
+    anywhere in the series so far; depends entirely on the not-yet-built instrument RQ34 and RQ I03 already
+    flag as a prerequisite.</div>
+  </div>
+</section>
+
+<section class="module" id="p5">
+  <h2><span class="num">05</span> Psychometric Instrumentation Surveyed: What Exists, What Is Missing, and Why the Gap Matters</h2>
+  <p>
+    This section consolidates, rather than introduces new material about, the specific instruments named
+    across Sections 1 through 4 — MSCEIT (ability model), EQ-i 2.0 (Bar-On's mixed/social model), TEIQue
+    (trait model) — alongside instruments not yet named in this module but relevant to a comprehensive
+    psychometric survey: the Schutte Self-Report Emotional Intelligence Test (SSEIT), an earlier and still
+    widely used self-report measure predating TEIQue's more theoretically refined trait framework, and the
+    Genos Emotional Intelligence Inventory, developed specifically for workplace-competency assessment and
+    closer in spirit to Goleman's organizational-psychology orientation (Section 2) than to either the
+    ability or trait research traditions proper. Surveying these together, rather than one at a time as
+    Sections 1 through 4 did, makes visible a structural fact worth stating plainly: every major existing EQ
+    instrument was developed and validated for ordinary-life emotional functioning — workplace performance,
+    relationship satisfaction, general wellbeing, clinical screening — and none was developed with aesthetic
+    reception, dramatic communication, or performance-mediated emotional transmission as its intended
+    measurement domain.
+  </p>
+  <p>
+    This is not a minor gap. It means every comparison this module has drawn in Sections 1 through 4 between
+    a classical construct (rasa-sūtra branch, doṣa/guṇa competency, sahṛdaya reception, trait/ability
+    distinction) and a modern EQ construct is, at the instrumentation level, a comparison between a
+    theoretical framework with no dedicated measurement tool (the classical side) and a theoretical
+    framework with mature, validated, but domain-mismatched measurement tools (the modern side). Any
+    future empirical program testing this white paper series' central claims — RQ31, RQ34, RQ I01, RQ I03,
+    RQ I04 above, all of which either require or would benefit from a validated aesthetic-reception
+    instrument — depends on closing this specific instrumentation gap before any of the more ambitious
+    proposed studies can proceed on solid psychometric footing.
+  </p>
+  <h3>5.1 What Building a "Rasa Reception Inventory" Would Actually Require</h3>
+  <p>
+    Constructing a validated instrument — provisionally named here, as <span class="tag synthesis">AI
+    Synthesis</span>, a Rasa Reception Inventory (RRI) — would need to follow standard psychometric test-
+    construction methodology: item generation grounded in the classical taxonomy (drawing directly on Part
+    I's sthāyibhāva/vyabhicāribhāva/sāttvika-bhāva vocabulary for item content), pilot testing across both
+    trained rasika and naive-spectator populations to establish discriminant validity between cultivated and
+    uncultivated reception (directly testing RQ12's elite-contingency question), convergent-validity testing
+    against existing ability-EI and trait-EI measures (to establish whether the RRI measures something
+    genuinely distinct from existing EQ constructs, addressing the same discriminant-validity concern
+    Section 2.1 raised for Goleman's model), and test-retest reliability testing across a training
+    intervention (directly addressing RQ I04's trainability question). This is a substantial, multi-year
+    psychometric development project in its own right, not a simple survey-writing exercise, and this
+    section flags it as the single highest-leverage foundational investment this entire white paper series
+    could make, since a validated RRI would unlock direct empirical testing of RQ01, RQ12, RQ31, RQ34, and
+    every question in this module that currently depends on an instrument that does not yet exist.
+  </p>
+  <table class="compare">
+    <tr><th>Existing instrument</th><th>Measurement tradition</th><th>Domain match to sahṛdaya reception</th></tr>
+    <tr><td>MSCEIT</td><td>Ability EI (performance-based)</td><td>Partial — general emotion perception only</td></tr>
+    <tr><td>EQ-i 2.0</td><td>Mixed/social EI (self-report)</td><td>Partial — interpersonal subscale only</td></tr>
+    <tr><td>TEIQue</td><td>Trait EI (self-report)</td><td>Weak — dispositional, not reception-specific</td></tr>
+    <tr><td>SSEIT</td><td>Early self-report EI</td><td>Weak — general, theoretically less refined</td></tr>
+    <tr><td>Genos EI Inventory</td><td>Workplace-competency EI</td><td>Weak — organizational domain mismatch</td></tr>
+    <tr><td>Rasa Reception Inventory (proposed)</td><td>Not yet built</td><td>Would be purpose-built for this domain</td></tr>
+  </table>
+  <span class="tag synthesis">AI Synthesis (proposed instrument and rightmost column); existing instruments' properties are Modern Scholarship</span>
+  <div class="rq-box">
+    <div class="rq-id">RQ I05</div>
+    <p>
+      Would a pilot Rasa Reception Inventory, built via the item-generation and validation process outlined
+      above, show adequate internal consistency and test-retest reliability in an initial small-sample
+      pilot, sufficient to justify the larger-scale validation study (convergent validity against MSCEIT/
+      EQ-i/TEIQue, discriminant validity between trained and naive populations) this section has outlined
+      as a prerequisite for nearly every other empirical question in this series?
+    </p>
+    <div class="rq-status">Open, and flagged as the single highest-priority foundational study in this
+    entire module — nearly every other research question in Sections 1 through 4 and several in Sections
+    6 through 15 below depend on this instrument existing in at least pilot form.</div>
+  </div>
+</section>
+
+<section class="module" id="p6">
+  <h2><span class="num">06</span> Alexithymia: A Clinical Failure of Vibhāva-Anubhāva Recognition, and What It Reveals by Contrast</h2>
+  <p>
+    Alexithymia — a clinically recognized construct, not a formal DSM diagnosis in its own right but a
+    well-established dimensional trait measured by instruments such as the Toronto Alexithymia Scale (TAS-20)
+    — describes a marked difficulty identifying and describing one's own emotions, a tendency toward
+    externally oriented thinking with reduced attention to internal affective states, and a constricted
+    imaginal capacity, documented at elevated rates in several clinical populations (some autism-spectrum
+    presentations, certain somatic symptom and eating-disorder populations, and some presentations following
+    early relational trauma) though also present at meaningful levels in the general, non-clinical population
+    as a dimensional trait rather than a strict category.
+  </p>
+  <p>
+    Alexithymia is directly relevant to this module because it names, in modern clinical vocabulary, a
+    specific and partial breakdown of exactly the cognitive machinery Part I's rasa-sūtra and Section 6
+    material presuppose as intact: a person with pronounced alexithymic traits would, by definition, have
+    substantial difficulty with precisely the manas-level absorption and buddhi-level identification Part
+    I's Section 6.1 describes as jointly necessary for successful abhinaya and, on the receiving side, for
+    sahṛdaya-hood itself — difficulty naming and locating one's own vibhāva-triggered internal state is,
+    almost definitionally, a difficulty with the raw material sādhāraṇīkaraṇa (Part I, Section 3.1) would
+    need to generalize into aesthetic material in the first place. This offers this section's first genuinely
+    novel comparative angle in the module: rather than testing whether a classical construct maps onto a
+    modern EQ ability, this section tests what happens to the classical model's own internal logic when a
+    documented clinical population lacks the baseline capacity that logic presupposes.
+  </p>
+  <h3>6.1 A Testable, Clinically Grounded Hypothesis</h3>
+  <p>
+    If the aesthetic-distance/sādhāraṇīkaraṇa mechanism (Part I, Section 3.2) operates by transforming raw,
+    self-referential emotional material into generalized aesthetic material available for camatkāra, and if
+    alexithymia specifically impairs a person's access to their own raw emotional material as a starting
+    point for that transformation, a specific, clinically grounded and directly testable hypothesis follows,
+    offered here as <span class="tag synthesis">AI Synthesis</span>: individuals with elevated TAS-20 scores
+    should show measurably reduced rasa-completion (however that comes to be operationalized once Section 5's
+    proposed instrument exists) relative to individuals with low alexithymic traits, exposed to identical
+    karaṇa-based performance stimuli, not because alexithymic individuals cannot perceive the performer's
+    anubhāva (the external, visible signal) but because they lack reliable access to the internal affective
+    substrate sādhāraṇīkaraṇa would need to activate and generalize. This hypothesis, if confirmed, would
+    supply strong convergent evidence for reading the sahṛdaya doctrine as tracking a genuine internal
+    cognitive-affective process rather than merely an external, socially performed appreciation.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I06</div>
+    <p>
+      Do TAS-20 alexithymia scores predict reduced self-reported and physiologically measured (per Part I's
+      D1 neuroscience appendix) rasa-completion during live karaṇa-based performance viewing, controlling
+      for general emotion-perception ability (MSCEIT scores), which would isolate alexithymia's specific
+      internal-access deficit from any general emotion-perception deficit?
+    </p>
+    <div class="rq-status">Open. A genuinely novel, clinically well-grounded study design not previously
+    proposed in this series; would require recruiting across the alexithymia trait spectrum in a general
+    population sample, a comparatively feasible recruitment target relative to several other studies
+    proposed in this module.</div>
+  </div>
+</section>
+
+<section class="module" id="p7">
+  <h2><span class="num">07</span> Attachment Theory, Affect Mirroring, and the Developmental Precursors of Sahṛdaya-Hood</h2>
+  <p>
+    Attachment theory, originating with John Bowlby and substantially developed empirically by Mary
+    Ainsworth's Strange Situation research and its extensive subsequent replication and refinement, documents
+    that early caregiver-infant interaction — specifically, the caregiver's capacity for accurate affect
+    mirroring (reflecting an infant's emotional state back to the infant in a recognizable, slightly
+    modulated form, a process Peter Fonagy and colleagues have developed further under the heading of
+    "marked mirroring" and mentalization theory) — is causally implicated in the child's subsequent
+    development of secure attachment and, more specifically relevant to this module, in the child's later
+    capacity for accurate mentalization: the ability to understand one's own and others' behavior in terms
+    of underlying mental and emotional states.
+  </p>
+  <p>
+    This developmental literature offers a plausible causal-precursor account for exactly the capacity Part
+    I's Section 3 (the sahṛdaya) and RQ12 leave developmentally unexplained: if a person's later capacity to
+    receive and complete another's aesthetic-emotional communication (sahṛdaya-hood) depends substantially on
+    a general mentalization capacity that attachment research shows is itself substantially shaped by early
+    caregiver affect-mirroring quality, this would supply attachment theory as a specific, testable
+    developmental-origin hypothesis for why sahṛdaya-hood might be unevenly distributed across a population
+    independent of later cultural training or exposure — directly relevant to RQ12's and RQ I04's trait-versus-
+    ability question, since attachment-derived mentalization capacity would behave, on the existing
+    developmental literature, more like an early-established, comparatively stable individual-difference
+    variable (closer to trait) than like a freely trainable adult skill (closer to ability), at least at the
+    baseline level prior to any later cultivation.
+  </p>
+  <h3>7.1 A Caution Against Deterministic Overreach</h3>
+  <p>
+    Attachment research itself, and mentalization-based clinical approaches built on it (Fonagy and Anthony
+    Bateman's mentalization-based treatment, developed originally for borderline personality presentations),
+    document that mentalization capacity, while shaped substantially by early experience, remains
+    meaningfully responsive to later, adult-life intervention — mentalization-based treatment's own clinical
+    evidence base rests specifically on demonstrating that adult mentalization deficits can improve with
+    structured therapeutic intervention, which tempers any strong deterministic reading of the attachment-
+    to-sahṛdaya bridge this section proposes. The more defensible claim, consistent throughout this module's
+    discipline, is that early attachment quality plausibly sets a baseline that later training (karaṇa/rasa
+    literacy programs, per RQ34 and RQ I04) can meaningfully shift rather than being unable to affect at all
+    — a position that resolves RQ12's tension in neither a purely trait nor purely ability direction but in a
+    developmentally realistic middle position consistent with how the broader psychological literature treats
+    most complex socio-emotional capacities.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I07</div>
+    <p>
+      Does adult mentalization capacity (measured via existing validated instruments such as the Reflective
+      Functioning Scale) predict baseline sahṛdaya-reception scores (once Section 5's proposed instrument
+      exists) prior to any karaṇa/rasa training, and does the magnitude of training-related improvement in
+      sahṛdaya-reception (RQ I04) differ by baseline mentalization capacity, testing whether attachment-
+      derived mentalization functions as a rate-limiting factor on trainability specifically?
+    </p>
+    <div class="rq-status">Open. Depends on the same not-yet-built instrument as several preceding questions;
+    offers a specific, well-grounded developmental-psychology angle distinct from the purely psychometric
+    framing of RQ I04 alone.</div>
+  </div>
+</section>
+
+<section class="module" id="p8">
+  <h2><span class="num">08</span> Dialectical Behavior Therapy's Emotion Regulation Module and the Doṣa System's Calibration Logic</h2>
+  <p>
+    Marsha Linehan's dialectical behavior therapy (DBT), developed originally for chronically suicidal and
+    self-harming individuals with borderline personality presentations and since adapted for a considerably
+    broader range of emotion-dysregulation presentations, includes a specific, manualized Emotion Regulation
+    skills module distinct in structure from the general process model (Gross) already surveyed in Part I's
+    D2.1: DBT's module teaches specific, nameable skills — identifying and labeling emotions accurately,
+    checking the facts of a triggering situation against the emotion's warranted intensity, and (in the
+    module's "opposite action" skill specifically) deliberately acting counter to an emotion's urge when the
+    emotion's intensity is not justified by the situation.
+  </p>
+  <p>
+    DBT's "check the facts" and "opposite action" skills map onto Part I's doṣa framework (Section 6.3) with
+    unusual precision, more precisely than Gross's more general process model did in Part I's D2.1: both
+    frameworks are specifically concerned with whether an expressed or felt emotional intensity is
+    *warranted* relative to the triggering situation — DBT's "justified emotion" assessment is functionally
+    equivalent to asking whether a performer's anubhāva is properly proportioned to its vibhāva, which is
+    precisely the doṣa taxonomy's own ativyāpti (over-representation) and avyāpti (under-representation)
+    fault categories applied to a clinical rather than dramaturgical context. This is a considerably closer
+    structural fit than the general Gross-model comparison Part I's D2.1 already drew, because DBT's skills
+    are explicit, teachable, manualized techniques in the same way the Nāṭyaśāstra's doṣa/guṇa system is an
+    explicit, teachable, corrective framework, rather than DBT and the doṣa system merely sharing an abstract
+    theoretical structure the way Gross's more general model did.
+  </p>
+  <h3>8.1 A Direct Comparative-Efficacy Research Design</h3>
+  <p>
+    DBT's Emotion Regulation module has a substantial, well-replicated evidence base for reducing emotional
+    reactivity and improving functioning across multiple clinical populations, making it an unusually strong
+    existing benchmark against which a karaṇa-based, doṣa-informed regulation-training protocol (extending
+    Part I's RQ33 clinical comparison beyond dance/movement therapy specifically to DBT's emotion-regulation
+    skills specifically) could be tested using DBT's own validated outcome measures (the Difficulties in
+    Emotion Regulation Scale, DERS, being the most widely used). This section proposes, as
+    <span class="tag synthesis">AI Synthesis</span>, that a karaṇa-based protocol explicitly built around the
+    doṣa taxonomy's calibration logic — teaching participants to recognize and correct their own over- and
+    under-expressed emotional responses using karaṇa-derived embodied exercises as the training medium,
+    rather than DBT's more purely cognitive-behavioral skill-instruction format — would be directly
+    comparable to standard DBT Emotion Regulation module outcomes on the DERS, offering a more precisely
+    matched clinical comparison than Part I's RQ33 dance/movement-therapy comparison alone provided.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I08</div>
+    <p>
+      Would a doṣa-informed karaṇa-based emotion-regulation protocol, tested against standard DBT Emotion
+      Regulation module instruction using the DERS as a shared outcome measure in a matched general
+      (non-clinical) adult population, show comparable, superior, or inferior effect sizes, and would any
+      observed difference be attributable to the embodied, karaṇa-specific training medium rather than to
+      the underlying calibration-logic content the two approaches share?
+    </p>
+    <div class="rq-status">Open. A more precisely matched comparative-efficacy design than Part I's RQ33,
+    using an existing, validated, widely used clinical outcome measure (DERS) with an extensive normative
+    base already established in the DBT literature.</div>
+  </div>
+</section>
+
+<section class="module" id="p9">
+  <h2><span class="num">09</span> Distress Tolerance and Aesthetic Distance: Sādhāraṇīkaraṇa as a Candidate Regulation Skill Class</h2>
+  <p>
+    DBT's second core skills module relevant to this comparison, Distress Tolerance, teaches skills for
+    withstanding intense emotional states without acting on maladaptive urges, including a specific
+    subcategory of "self-soothing" and "radical acceptance" techniques aimed at helping a person remain
+    engaged with, rather than avoidant of, a difficult emotional reality while reducing its capacity to
+    produce crisis-level distress. This section treats Distress Tolerance separately from Section 8's
+    Emotion Regulation module because the two DBT modules address structurally different problems — Emotion
+    Regulation concerns calibrating an emotion's expressed intensity to its warrant (Section 8's doṣa
+    parallel), while Distress Tolerance concerns remaining engaged with an already-present, intensely felt
+    emotional state without being overwhelmed by it, a considerably closer functional match to Part I's
+    Section 3.2 aesthetic-distance/sādhāraṇīkaraṇa mechanism than Emotion Regulation's calibration logic was.
+  </p>
+  <p>
+    Recall Part I's Section 3.2 argument: sādhāraṇīkaraṇa allows a spectator to engage fully with a
+    represented emotion's full charge (including the sorrowful and fearful rasas) while remaining in a
+    reflective rather than reactive relationship to it, producing camatkāra rather than raw personal
+    distress. This is, functionally, exactly what DBT's radical-acceptance and self-soothing techniques aim
+    to produce clinically: full engagement with a difficult emotional reality, held at a psychological
+    distance sufficient to prevent overwhelm, without avoidance or suppression of the emotion itself. The
+    parallel here is offered as <span class="tag synthesis">AI Synthesis</span>, but it rests on a genuine
+    structural correspondence between two independently developed frameworks — one classical-aesthetic, one
+    modern-clinical — converging on the same underlying psychological problem: how to remain engaged with,
+    rather than either overwhelmed by or defended against, an intense emotional stimulus.
+  </p>
+  <h3>9.1 A Specific Divergence Worth Naming</h3>
+  <p>
+    One meaningful divergence deserves direct statement: DBT's distress-tolerance skills are typically
+    taught and deployed in response to the practitioner's own genuinely personal, self-referential distress
+    (a real crisis, a real loss), whereas sādhāraṇīkaraṇa's entire mechanism (Part I, Section 3.1) depends
+    specifically on de-particularizing the triggering stimulus away from the spectator's own personal,
+    self-referential concern. This is not a minor technical difference; it means the two techniques may
+    achieve a superficially similar phenomenological outcome (engaged-but-not-overwhelmed) through
+    functionally opposite routes — DBT's distress tolerance works by helping a person stay with their own
+    particular, self-referential pain; sādhāraṇīkaraṇa works by helping a spectator engage with a
+    de-particularized, generalized version of a pain that is, by design, not their own. Whether these
+    convergent phenomenological outcomes via divergent mechanisms represent two genuinely different
+    psychological processes that happen to feel similar, or two surface variants of one deeper shared
+    regulatory mechanism, is a question this section leaves explicitly open rather than resolving by
+    assertion.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I09</div>
+    <p>
+      Using physiological measures (heart-rate variability, skin conductance, per Part I's D1 and D4
+      appendices) alongside self-report, does engagement in DBT-style distress tolerance (with a genuinely
+      personal stressor) and sahṛdaya-style aesthetic-distance engagement (with a de-particularized,
+      performed stressor) show the same or different physiological regulation signatures, testing whether
+      the two techniques' convergent phenomenology reflects one shared mechanism or two distinct ones?
+    </p>
+    <div class="rq-status">Open. A genuinely novel comparative-mechanism study; would require careful
+    experimental design to equate stimulus intensity across the personal-stressor and performed-stressor
+    conditions, a nontrivial methodological challenge this section flags directly.</div>
+  </div>
+</section>
+
+<section class="module" id="p10">
+  <h2><span class="num">10</span> Mood Disorders, Anhedonia, and the Camatkāra/Reward-Circuit Question</h2>
+  <p>
+    Anhedonia — the clinically documented, diagnostically significant reduced capacity to experience
+    pleasure, a core symptom domain in major depressive disorder and also documented, often more severely
+    and more treatment-resistant, in some presentations of schizophrenia-spectrum disorders — offers this
+    module's clearest point of contact with Part I's D1.3 neuroaesthetics material on camatkāra and
+    reward-circuit engagement, extended here from a basic-science framing into a specifically clinical one.
+    If camatkāra, as Part I's D1.3 proposed, involves a genuinely distinct engagement of reward-related
+    neural circuitry layered on top of whatever content-specific circuitry a given rasa's represented
+    emotion independently engages, then a clinical population with documented reward-circuit dysfunction
+    (anhedonia, mechanistically associated in the depression literature with blunted mesolimbic dopaminergic
+    response, per work associated with researchers including Diego Pizzagalli) offers a directly testable
+    clinical population for probing whether camatkāra's reward component is genuinely dissociable from a
+    rasa's base emotional content.
+  </p>
+  <p>
+    The specific, clinically grounded prediction this section proposes, as <span class="tag synthesis">AI
+    Synthesis</span> building on the established anhedonia literature (<span class="tag modern">Modern
+    Scholarship</span>): individuals with clinically significant anhedonia should show preserved or only
+    modestly reduced ability to correctly identify a performance's represented rasa content (anubhāva
+    perception and vibhāva comprehension, per Section 1's ability-model mapping, should remain largely
+    intact, since these are cognitive-perceptual rather than reward-circuit-dependent processes) while
+    showing disproportionately reduced self-reported camatkāra specifically (the aesthetic-pleasure
+    component this module's D1.3 discussion in Part I proposed as reward-circuit-dependent) — a dissociation
+    pattern that, if confirmed, would supply strong clinical evidence that camatkāra is a genuinely separable
+    component of rasa completion rather than simply another name for accurate emotional recognition.
+  </p>
+  <h3>10.1 Clinical and Ethical Considerations Specific to This Population</h3>
+  <p>
+    Any study recruiting a clinically depressed or anhedonic population carries research-ethics
+    considerations beyond those attaching to the general-population studies proposed elsewhere in this
+    module: informed consent processes must account for the population's condition-specific vulnerabilities,
+    the study protocol must not substitute for or delay indicated clinical treatment, and researchers must
+    be alert to the possibility that a null or negative finding (no preserved rasa-recognition, general
+    across-the-board blunting rather than a specific camatkāra-selective dissociation) is itself a clinically
+    meaningful and reportable result rather than a failed study, consistent with standard good practice in
+    clinical psychiatric research generally.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I10</div>
+    <p>
+      In a clinical sample with DSM-criteria major depressive disorder and documented anhedonia (measured
+      via the Snaith-Hamilton Pleasure Scale or comparable instrument), does karaṇa-based performance
+      viewing show the predicted dissociation — preserved vibhāva/anubhāva recognition accuracy alongside
+      disproportionately reduced self-reported camatkāra — relative to a matched non-depressed control
+      group, and does camatkāra reduction correlate with Snaith-Hamilton severity in a dose-dependent way?
+    </p>
+    <div class="rq-status">Open. Requires clinical-population recruitment under appropriate psychiatric
+    research ethical oversight; flagged as methodologically demanding but conceptually one of the most
+    theoretically informative studies proposed in this module.</div>
+  </div>
+</section>
+
+<section class="module" id="p11">
+  <h2><span class="num">11</span> PTSD, Emotional Numbing, and Sāttvika Bhāva as a Differential Diagnostic Marker</h2>
+  <p>
+    Post-traumatic stress disorder's documented symptom architecture includes, alongside its more widely
+    known intrusion and hyperarousal symptom clusters, a distinct negative-alterations-in-cognition-and-mood
+    cluster substantially characterized by emotional numbing — a documented, measurable reduction in the
+    capacity to experience and express a range of emotions, including positive ones, distinct in mechanism
+    (associated in the trauma-neurobiology literature with dorsal-vagal and dissociative processes, per Part
+    I's D10.4 polyvagal-informed discussion) from the anhedonia discussed in Section 10, which is typically
+    understood as a reward-circuit-specific deficit rather than a broader dissociative-numbing phenomenon.
+    This section treats PTSD-related numbing separately from Section 10's anhedonia specifically because the
+    two present a genuinely distinguishable clinical and mechanistic profile, and because Part I's Section 6
+    sāttvika bhāva taxonomy offers a specific, underused diagnostic angle on exactly this distinction.
+  </p>
+  <p>
+    Recall Part I's Table in Section 6: the eight sāttvika bhāvas (stambha/paralysis, sveda/perspiration,
+    romāñca/horripilation, svarabheda/voice-break, vepathu/trembling, vaivarṇya/pallor, aśru/tears, pralaya/
+    fainting) are involuntary markers the tradition treats as reliable signs of genuine emotional absorption,
+    distinguishable from merely performed (kṛtrima) expression. A person experiencing PTSD-related emotional
+    numbing would, on clinical grounds, be expected to show measurably reduced production of these
+    involuntary markers when exposed to emotionally evocative material generally — not merely reduced
+    self-reported feeling, but reduced observable autonomic signature — offering, as
+    <span class="tag synthesis">AI Synthesis</span>, a specific, objectively measurable (rather than purely
+    self-report-dependent) clinical application of the sāttvika bhāva taxonomy: using observed sāttvika-bhāva
+    production during structured karaṇa-based or other performance-based emotional stimulus exposure as a
+    differential marker distinguishing PTSD-related dissociative numbing (predicted global sāttvika-bhāva
+    suppression, including to non-trauma-related stimuli) from anhedonia specifically (predicted preservation
+    of most sāttvika-bhāva categories with selective camatkāra/reward-specific reduction, per Section 10).
+  </p>
+  <h3>11.1 A Direct Clinical-Utility Argument, Distinct From the Basic-Science Framing</h3>
+  <p>
+    This section's proposal differs in kind from most of this module's other proposed studies, which
+    primarily test whether a classical construct converges with a modern one. Here, the proposed application
+    runs in the opposite direction: if the sāttvika bhāva taxonomy's eight-category structure proves more
+    differentially sensitive to the numbing-versus-anhedonia distinction than existing standard clinical
+    instruments (which typically measure "emotional numbing" and "anhedonia" as related but not always
+    sharply distinguished constructs), this would constitute a case where the classical framework offers
+    modern clinical practice something modern instrumentation does not yet cleanly provide — a genuinely
+    reciprocal contribution distinct from every other comparison in this module, where the modern literature
+    has so far been positioned as the evaluating standard rather than the beneficiary.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I11</div>
+    <p>
+      Does observed sāttvika-bhāva production during structured emotional-stimulus exposure differentiate
+      PTSD patients with prominent numbing symptoms from depressed patients with prominent anhedonia more
+      sharply than existing standard clinical instruments (the Clinician-Administered PTSD Scale's numbing
+      items compared against the Snaith-Hamilton Pleasure Scale) currently do, and could an eight-category
+      sāttvika-bhāva observation protocol be developed and validated as a novel differential-diagnostic aid?
+    </p>
+    <div class="rq-status">Open. The most clinically translational single question in this module; would
+    require collaboration with trauma-psychiatry and mood-disorder clinical research programs and careful
+    protocol development before any patient-facing study could proceed.</div>
+  </div>
+</section>
+
+<section class="module" id="p12">
+  <h2><span class="num">12</span> Autism-Spectrum Presentations and Embodied-Expression Training: A Distinct Population From Alexithymia Alone</h2>
+  <p>
+    Section 6 already noted that alexithymia is documented at elevated rates within some autism-spectrum
+    presentations, but this section treats autism-spectrum presentations as a distinct clinical and
+    developmental population in their own right, because autism-spectrum differences in social-emotional
+    communication are considerably broader than alexithymia's specific internal-recognition deficit alone,
+    and because the existing drama-therapy and dance/movement-therapy literature (Part I, D2.2) documents
+    autism-spectrum populations as a specific, clinically important application area for embodied-expression
+    intervention, distinct from the general clinical population that literature otherwise addresses.
+  </p>
+  <p>
+    Existing occupational-therapy and speech-language-pathology literature on autism-spectrum social-
+    communication intervention documents that structured, externally cued, rule-governed movement and
+    gesture training (rather than open-ended, improvisational movement work) is, for at least some
+    autism-spectrum presentations, more accessible and more readily generalized than unstructured
+    expressive-movement approaches, plausibly because rule-governed structure reduces the ambiguity and
+    improvisational social-inference demand that some autism-spectrum presentations find specifically
+    difficult. This is directly relevant to Part I's Section 4.1a-4.1b combinatorial, rule-governed karaṇa/
+    aṅgahāra architecture: a karaṇa-based intervention would, by construction, offer exactly this kind of
+    structured, rule-governed movement vocabulary — closer in structural character to the kind of
+    intervention this literature documents as more accessible for some autism-spectrum presentations than
+    to the open-ended improvisational movement work more typical of general dance/movement therapy practice.
+  </p>
+  <h3>12.1 A Caution Against Overgeneralizing Across a Heterogeneous Population</h3>
+  <p>
+    Autism-spectrum presentations are, as the clinical and developmental-psychology literature emphasizes
+    consistently, profoundly heterogeneous, and this section explicitly declines to generalize the
+    structured-movement-accessibility hypothesis above across the full spectrum without qualification: what
+    is documented for some presentations (a preference for rule-governed over improvisational structure) is
+    not documented as universal across the spectrum, and any karaṇa-based intervention study in this
+    population would need individualized assessment and flexible protocol adaptation rather than a single
+    fixed intervention format applied uniformly, consistent with standard best practice in autism-spectrum
+    clinical intervention research generally.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I12</div>
+    <p>
+      Does a structured, rule-governed karaṇa-based movement intervention show greater engagement,
+      retention, and measurable social-communication outcome improvement (using existing validated
+      autism-specific social-communication outcome measures) relative to standard unstructured dance/
+      movement therapy, specifically in the subset of autism-spectrum presentations already documented in
+      the broader literature as showing a preference for rule-governed structure, and does this preference
+      pattern predict differential response within a single study sample?
+    </p>
+    <div class="rq-status">Open. Would require careful, individualized-assessment-based recruitment and
+    protocol design in partnership with autism-spectrum clinical specialists; flagged as requiring the same
+    degree of population-specific clinical-safety care Part I's RQ52 (trauma-population) already modeled.</div>
+  </div>
+</section>
+
+<section class="module" id="p13">
+  <h2><span class="num">13</span> Positive Psychology, Flow States, and Camatkāra as a Candidate Flow-Adjacent Construct</h2>
+  <p>
+    Mihaly Csikszentmihalyi's flow-state research within positive psychology documents a well-replicated
+    psychological state characterized by complete absorption in an activity, a felt merging of action and
+    awareness, a sense of control balanced against appropriate challenge, and a distinctive, intrinsically
+    rewarding quality of experience distinct from ordinary pleasure — a state most reliably produced,
+    Csikszentmihalyi's research documents, under conditions of well-matched challenge-to-skill ratio, clear
+    goals, and immediate feedback, and studied extensively in both performers (musicians, athletes,
+    surgeons) and, to a lesser but still substantial extent, in spectators and audiences of skilled
+    performance.
+  </p>
+  <p>
+    This literature bears on two distinct populations this module has already discussed separately, offering
+    a further, previously undeveloped angle on each: for the performer, flow-state research offers a modern
+    experiential-psychology vocabulary closely resonant with Part I's Section 6.1 manas/buddhi dual-process
+    requirement — flow's "merging of action and awareness" is structurally similar to the successful
+    integration of manas-absorption and buddhi-control the doctrinal module argued successful abhinaya
+    requires, with flow's specific challenge-skill-balance criterion offering, as
+    <span class="tag synthesis">AI Synthesis</span>, an empirically testable prediction: a performer executing
+    karaṇa sequences precisely matched to their current skill level (neither too simple nor beyond their
+    current competence) should report flow-state phenomenology more reliably than a performer executing
+    sequences poorly matched to their skill level in either direction, giving the doṣa/guṇa competency
+    framework (Section 2) a direct performer-experience outcome measure beyond the purely observational
+    fault-taxonomy Part I's Section 6.3 already described.
+  </p>
+  <h3>13.1 The Spectator Side: Is Camatkāra a Flow-Adjacent or Flow-Distinct Construct?</h3>
+  <p>
+    For the spectator, this section proposes a more genuinely open comparative question than the performer-
+    side application above: camatkāra (aesthetic relish, Part I Section 3.2) and flow share a family
+    resemblance — both describe a distinctively absorbed, intrinsically rewarding experiential state — but
+    flow's defining criteria (challenge-skill balance, a sense of control, clear goals and feedback) describe
+    conditions more naturally suited to an active participant than to a spectator receiving, rather than
+    producing, a performance. Existing flow research on audiences and spectators (a smaller literature than
+    the performer-focused flow research) suggests spectator flow states exist but may be structured
+    differently, with "control" in particular functioning more as trust in the performer's competence than
+    as the spectator's own agentive control. Whether camatkāra should be modeled as a genuine instance of
+    spectator flow, a related but conceptually distinct aesthetic-absorption state, or an entirely separate
+    construct that happens to share flow's general phenomenological register, is a question this section
+    leaves explicitly and deliberately open.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I13</div>
+    <p>
+      Using validated flow-state self-report measures (the Flow State Scale or comparable instrument)
+      alongside a future Rasa Reception Inventory (Section 5), do spectators reporting high camatkāra during
+      karaṇa-based performance also report flow-state phenomenology on independent flow measures, and does
+      the correlation pattern more closely resemble documented spectator-flow research or suggest camatkāra
+      is measuring something flow research does not currently capture?
+    </p>
+    <div class="rq-status">Open. Depends partly on the not-yet-built Rasa Reception Inventory (Section 5)
+    for the camatkāra measure specifically, though could in principle be piloted with simple self-report
+    camatkāra items pending that instrument's full development.</div>
+  </div>
+</section>
+
+<section class="module" id="p14">
+  <h2><span class="num">14</span> Health Psychology: EQ as a Predictor of Physical Health Outcomes, and the Karaṇa-Practice Extension</h2>
+  <p>
+    Health psychology's substantial literature on emotional intelligence as a predictor of physical health
+    outcomes — documenting, across multiple meta-analytic reviews, modest but consistent associations
+    between higher measured EQ (across both ability and trait/mixed measurement traditions) and better
+    self-reported health, reduced healthcare utilization for stress-related complaints, and in some
+    longitudinal studies, better cardiovascular risk profiles, plausibly mediated through better health-
+    behavior adherence and more effective coping-strategy selection under stress — offers a distinct,
+    outcomes-focused extension of the more mechanism-focused psychoneuroimmunology material Part I's D10.2
+    already surveyed.
+  </p>
+  <p>
+    This section's specific contribution, distinct from D10.2's chronic-stress-immune-marker framing, is to
+    ask a health-behavioral-mediation question rather than a direct physiological-mechanism question: if
+    higher measured EQ predicts better health outcomes substantially through better health-behavior adherence
+    and coping-strategy selection (the mediating pathway health-psychology research most consistently
+    documents, rather than any direct, unmediated physiological EQ-to-health pathway), then a karaṇa-based
+    training program's plausible health benefit, if any exists, should be tested specifically against this
+    mediation model: does karaṇa-based training improve measured EQ (using whichever instrument Sections 1
+    through 5 establish as most appropriate) in a way that subsequently predicts improved health-behavior
+    adherence and coping-strategy selection, rather than assuming any direct physiological benefit
+    independent of this behavioral-mediation pathway.
+  </p>
+  <h3>14.1 Why This Mediation-Focused Framing Matters for Study Design</h3>
+  <p>
+    This distinction matters directly for how any future karaṇa-and-health study should be designed,
+    offered here as <span class="tag synthesis">AI Synthesis</span> building on the established health-
+    psychology mediation literature: a study measuring only direct physiological outcomes (Part I's RQ50
+    psychoneuroimmunology proposal, for instance) without also measuring the intervening EQ and health-
+    behavior variables this literature identifies as the primary mediating pathway would be poorly
+    positioned to explain *why* any observed physiological benefit occurred, whereas a study explicitly
+    measuring EQ change, health-behavior change, and physiological outcome together, in a full mediation-
+    model design, would allow a much more precise causal account — testing whether karaṇa training's
+    plausible health benefit (if any) runs through the same EQ-behavior-health pathway general health
+    psychology already documents, or operates through some other route specific to karaṇa practice (direct
+    entrainment effects per Part I's D4, for instance) that this general mediation model would not capture.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I14</div>
+    <p>
+      In a longitudinal karaṇa-training study measuring EQ (via a validated instrument), health-behavior
+      adherence, and physiological health markers together, does any observed physiological benefit show
+      the mediation pattern (training → EQ improvement → behavior improvement → physiological improvement)
+      documented in the general health-psychology EQ literature, or does it appear to operate through a
+      more direct route (entrainment, sāttvika-bhāva-mediated regulation) not captured by the standard
+      EQ-behavior-health mediation model?
+    </p>
+    <div class="rq-status">Open. A methodologically sophisticated full-mediation study design, best
+    positioned as a later-phase extension once the simpler component studies proposed elsewhere in this
+    module (RQ I05's instrument, Part I's RQ50 physiological measures) have independently established their
+    respective feasibility.</div>
+  </div>
+</section>
+
+<section class="module" id="p15">
+  <h2><span class="num">15</span> Medical Education Revisited: Empathy Erosion in Clinical Training and a Doṣa-Informed Countermeasure</h2>
+  <p>
+    Part I's D2 medical-sciences appendix (Section 10.8) already discussed standardized-patient methodology
+    as a structural parallel to the fourfold abhinaya system, treating medical education as a curriculum-
+    design question. This closing section takes up a related but genuinely distinct question specific to
+    the psychological literature on medical trainees themselves: the well-documented, longitudinally tracked
+    phenomenon of empathy erosion during medical training and residency, in which measured clinical empathy
+    (using validated instruments such as the Jefferson Scale of Empathy) shows a consistent, replicated
+    decline across the clinical-training years in multiple studies across different countries and specialty
+    tracks, a finding substantially associated with the work of Mohammadreza Hojat and colleagues developing
+    and applying the Jefferson Scale longitudinally.
+  </p>
+  <p>
+    This documented erosion is directly relevant to this module's EQ framework because it represents a
+    measurable decline in precisely the receptive, other-oriented competency (structurally close to Section
+    3's Bar-On interpersonal-subscale mapping and to the sahṛdaya's receptive requirement, Part I Section 3)
+    occurring within a population whose professional function specifically requires that competency to
+    remain intact or improve, not decline, across training — the empathy-erosion literature's leading
+    explanatory hypotheses (documented emotional exhaustion, defensive detachment as a coping response to
+    repeated exposure to suffering, and the sheer volume of clinical-technical content displacing
+    relational-skill practice time) describe, in modern clinical-education vocabulary, a documented instance
+    of exactly the doṣa-category failure (Part I, Section 6.3) this white paper series has repeatedly
+    proposed as testable: a systematic drift toward under-calibrated (avyāpti-type) affective responsiveness
+    relative to what a clinical situation's emotional stakes warrant, developing gradually across a training
+    trajectory under sustained high-stress exposure.
+  </p>
+  <h3>15.1 A Specific, Falsifiable Countermeasure Proposal</h3>
+  <p>
+    This section proposes, as <span class="tag synthesis">AI Synthesis</span> building directly on Part I's
+    Section 10.8 standardized-patient framework and this module's Section 8 DBT-doṣa comparison, a specific
+    falsifiable countermeasure hypothesis distinct from either prior discussion: a doṣa-informed
+    calibration-monitoring module — periodic structured self- and peer-assessment of trainees' clinical
+    affective responsiveness against the same over/under-calibration framework Section 6.3's doṣa taxonomy
+    provides, administered longitudinally alongside standard Jefferson Scale tracking across the training
+    years — could function as an early-warning and corrective tool for empathy erosion specifically,
+    analogous to how the doṣa taxonomy's own historical function (Part I, Section 6.3) was diagnostic and
+    corrective rather than merely descriptive. This closes the module by returning, as its final and most
+    directly applied comparison, to the same doṣa/guṇa framework Section 2 opened with — tested here not
+    against a population of performing artists but against a population of medical trainees, in a domain
+    where the calibration-failure pattern the classical framework describes is already independently
+    documented as a serious, longitudinally tracked clinical-education problem in its own right.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I15</div>
+    <p>
+      Would a longitudinal doṣa-informed calibration-monitoring module, administered alongside standard
+      Jefferson Scale tracking across medical training, show earlier detection of empathy-erosion onset
+      (relative to Jefferson Scale decline alone) and, when paired with a targeted corrective intervention
+      at first detection, show measurably reduced overall empathy decline across the training trajectory
+      compared to a control cohort receiving standard Jefferson Scale tracking without the doṣa-informed
+      module?
+    </p>
+    <div class="rq-status">Open. The most directly applied and institutionally actionable single proposal
+    in this entire module, given medical education's existing longitudinal-tracking infrastructure
+    (Jefferson Scale administration is already standard practice in many programs) and given Part I's
+    Section 10.8 already establishing medical education as the lowest-barrier-to-entry clinical
+    application domain in the series.</div>
+  </div>
+</section>
+
+<section id="ext-intro" style="max-width:880px; margin:0 auto; padding:70px 24px 10px; border-top:3px double var(--gold);">
+  <div class="eyebrow" style="text-align:center; font-family:'Cinzel',serif; letter-spacing:.28em; font-size:13px; color:var(--gold); text-transform:uppercase; margin-bottom:14px;">Extended Sub-Domain Appendix</div>
+  <h2 style="font-family:'Cinzel', serif; color:var(--gold-bright); font-size:28px; text-align:center; margin:0 0 18px;">
+    Ten Further Psychological and Medical Sub-Fields
+  </h2>
+  <p class="lede" style="text-align:left;">
+    The fifteen sections above drew on the psychological and medical literatures most directly organized
+    around emotional-intelligence measurement and clinical emotion-regulation practice. Ten further
+    sub-fields — each with its own distinct methods, populations, and evidentiary standards — bear on this
+    module's claims from angles the first fifteen sections did not reach: cross-cultural universality
+    research, health economics, behavioral genetics, developmental screening, geriatric psychology,
+    organizational psychology, forensic psychology, telehealth delivery science, psychopharmacology, and
+    grief psychology. This appendix treats each briefly but substantively, holding the same evidentiary
+    discipline as the rest of this module.
+  </p>
+</section>
+
+<section class="module" id="p16">
+  <h2><span class="num">16</span> Cross-Cultural Psychology: Emotion-Perception Universality Debates Applied to Rasa-Specific Content</h2>
+  <p>
+    Cross-cultural emotion research descends substantially from the same Ekman-tradition fieldwork Part I's
+    D3.1 already surveyed for basic-emotion universality generally, but a distinct and more specialized
+    literature has grown around a narrower question directly relevant to this module: do culturally specific,
+    stylized emotional-expression systems — not spontaneous facial expression, but trained, conventionalized
+    performance vocabularies — transfer their communicative accuracy across cultural boundaries, or does
+    stylization introduce a culture-specific decoding requirement that spontaneous expression does not carry?
+    Existing cross-cultural studies of trained expressive systems (some conducted on Noh theatre's masked
+    conventions, some on West African ritual dance vocabularies) generally find reduced but non-zero
+    cross-cultural recognition accuracy for stylized material relative to spontaneous expression, a pattern
+    directly relevant to Part I's RQ01 (does karaṇa vocabulary remain decodable across the stylization
+    threshold) extended here specifically to the cross-cultural rather than merely cross-training-level
+    case.
+  </p>
+  <p>
+    This section's specific, testable extension, offered as <span class="tag synthesis">AI Synthesis</span>
+    building on the existing cross-cultural stylized-expression literature (<span class="tag modern">Modern
+    Scholarship</span>): would a culturally naive but cross-culturally emotion-competent viewer (someone with
+    no exposure to Indian classical dance but with documented normal-range basic-emotion recognition ability)
+    show above-chance recognition of the rasa a given karaṇa-based sequence intends to convey, and would
+    recognition accuracy vary systematically by rasa — with rasas closer to Ekman's cross-culturally
+    universal basic-emotion set (bhayānaka/fear, raudra/anger) predicted to transfer better than rasas with
+    no clean basic-emotion analogue (śṛṅgāra/erotic-romantic affect, already flagged as a poor Ekman-fit in
+    Part I's Section 2.1).
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I16</div>
+    <p>
+      Does cross-cultural, culturally naive recognition accuracy for karaṇa-conveyed rasa content vary
+      systematically by how closely a given rasa's underlying sthāyibhāva maps onto Ekman's cross-culturally
+      validated basic-emotion set, and would this provide an independent, cross-cultural test of the
+      Ekman/sthāyibhāva divergence Part I's Section 2.1 already flagged on textual-comparative grounds alone?
+    </p>
+    <div class="rq-status">Open. A directly executable cross-cultural recognition study using existing
+    stylized-performance-recognition methodology, requiring recruitment of culturally naive viewer
+    populations, a comparatively low-barrier recruitment target relative to several other studies in this
+    series.</div>
+  </div>
+</section>
+
+<section class="module" id="p17">
+  <h2><span class="num">17</span> Health Economics: Cost-Effectiveness Modeling Against Existing EQ and Wellbeing Interventions</h2>
+  <p>
+    Health economics contributes a distinct evidentiary standard this module has not yet applied: not
+    whether an intervention shows a statistically significant effect, but whether its effect size per unit
+    cost compares favorably to existing, already-funded alternatives, typically expressed via
+    cost-per-quality-adjusted-life-year (QALY) or comparable standardized metrics used in health-technology
+    assessment. Existing school-based social-emotional-learning programs (Part I, D3.3) and existing
+    workplace EQ-training programs (Section 21 below) both have published cost-effectiveness data in at
+    least some jurisdictions, offering an existing comparison baseline against which any future karaṇa-based
+    EQ-training program's cost-effectiveness could be benchmarked, rather than evaluated on effect size
+    alone without reference to delivery cost.
+  </p>
+  <p>
+    This section's contribution, as <span class="tag synthesis">AI Synthesis</span>, is to flag a specific
+    structural cost consideration relevant to any future karaṇa-program economic evaluation: unlike many
+    manualized psychological interventions (DBT modules, standard SEL curricula) that can be delivered by
+    briefly trained non-specialist facilitators following a written protocol, karaṇa-based instruction
+    requires teachers with genuine embodied technical competence in the movement vocabulary itself,
+    plausibly implying a higher per-session delivery cost and a longer facilitator-training pipeline than
+    many comparison interventions, a cost structure that would need to be weighed explicitly against any
+    documented effect-size advantage before a favorable cost-effectiveness conclusion could be drawn.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I17</div>
+    <p>
+      Once effect-size data exists from any of this module's proposed studies (RQ35 from Part I's D3.3
+      extension, or RQ I08's DBT comparison), would a formal cost-effectiveness analysis, accounting for
+      karaṇa-instructor training-pipeline costs specifically, show a favorable, comparable, or unfavorable
+      cost-per-outcome-unit ratio relative to existing SEL and DBT-based programs already carrying published
+      cost-effectiveness data?
+    </p>
+    <div class="rq-status">Open. A necessary downstream analysis once primary effect-size data exists;
+    cannot proceed independently of the underlying efficacy studies this and prior sections have proposed.</div>
+  </div>
+</section>
+
+<section class="module" id="p18">
+  <h2><span class="num">18</span> Behavioral Genetics: Twin-Study Heritability of Emotion-Recognition Ability and Its Bearing on Sahṛdaya-Hood</h2>
+  <p>
+    Behavioral-genetic twin-study research on emotion-recognition ability specifically (distinct from the
+    broader personality-trait heritability literature) documents moderate heritability estimates for
+    facial-emotion-recognition accuracy in several twin cohorts, alongside substantial shared and
+    non-shared environmental contribution — a standard finding pattern across most complex psychological
+    traits, where heritability estimates in the moderate range (typically documented somewhere in the
+    broad vicinity of one-third to one-half of population variance, with meaningful variation across
+    specific studies and emotion categories) coexist with substantial environmental malleability, rather
+    than heritability implying fixity.
+  </p>
+  <p>
+    This literature offers a further, genetically grounded angle on Part I's RQ12 and this module's RQ I04
+    trait-versus-ability question, distinct from the developmental (attachment-theory) angle Section 7
+    already provided: if baseline emotion-recognition ability shows moderate heritability, then some portion
+    of any observed population variation in baseline sahṛdaya-readiness (prior to any training) would be
+    expected, on general behavioral-genetic principles, to reflect heritable individual difference rather
+    than solely cultural-training-access difference — a finding that would neither confirm nor refute the
+    fifth-Veda's universal-address claim (Part I, Section 1) but would specify more precisely what "universal"
+    can defensibly mean: not that all individuals begin from an identical baseline, but that a trainable
+    capacity is broadly distributed with meaningful individual variation, the same qualified sense in which
+    most human cognitive and social capacities are understood to be broadly, not uniformly, distributed.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I18</div>
+    <p>
+      Would a twin-study design, administering baseline (pre-training) sahṛdaya-reception measures (once
+      Section 5's proposed instrument exists) to monozygotic and dizygotic twin pairs, yield a heritability
+      estimate for baseline aesthetic-reception capacity comparable to, higher than, or lower than existing
+      heritability estimates for general facial-emotion-recognition ability, and would any divergence
+      suggest aesthetic-reception specifically draws on a distinguishable genetic-environmental architecture
+      from general emotion recognition?
+    </p>
+    <div class="rq-status">Open. Requires the same not-yet-built instrument as several earlier questions,
+    plus access to an existing twin registry; flagged as a longer-horizon study given both prerequisites.</div>
+  </div>
+</section>
+
+<section class="module" id="p19">
+  <h2><span class="num">19</span> Pediatric Developmental Screening: Early-Childhood Emotion-Recognition Milestones and Karaṇa-Literacy Readiness</h2>
+  <p>
+    Developmental-pediatrics and developmental-psychology research documents a well-established, age-normed
+    sequence of emotion-recognition milestones across early childhood — basic facial-expression
+    discrimination emerging in infancy (Part I, D3.1), more complex blended and self-conscious emotion
+    recognition (embarrassment, pride, guilt) typically emerging across the preschool years, and
+    perspective-taking-dependent emotion attribution (understanding that a character's emotion may differ
+    from an observer's own, or from what the situation would evoke in the observer) typically consolidating
+    across the early school-age years, substantially tracking Theory of Mind development more broadly.
+  </p>
+  <p>
+    This developmental sequence bears directly on Part I's RQ35 (school-based karaṇa/rasa curriculum
+    proposal) in a way neither Part I nor this module's Section 12 (autism-spectrum populations
+    specifically) yet addressed: age-appropriateness of curriculum content. A karaṇa/rasa-literacy curriculum
+    module introduced before a child's perspective-taking capacity has consolidated (per standard Theory of
+    Mind developmental timelines) would plausibly be attempting to teach sādhāraṇīkaraṇa-dependent content
+    (generalizing a triggering vibhāva away from one's own immediate perspective, per Part I Section 3.1)
+    before the underlying perspective-taking machinery that mechanism depends on has developmentally
+    matured, offered here as <span class="tag synthesis">AI Synthesis</span> — suggesting a specific,
+    developmentally informed age-window recommendation for any future curriculum pilot, rather than a
+    single fixed grade-level target applied without reference to the underlying developmental-readiness
+    literature.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I19</div>
+    <p>
+      Does measured curriculum uptake and outcome-measure improvement in a school-based karaṇa/rasa-literacy
+      pilot (Part I, RQ35) differ systematically by children's independently assessed Theory of Mind and
+      perspective-taking developmental stage, and would this justify a specific minimum-age or
+      developmental-readiness threshold for curriculum introduction distinct from a simple fixed grade-level
+      recommendation?
+    </p>
+    <div class="rq-status">Open. Would require pairing the RQ35 pilot design with standard developmental
+    Theory of Mind assessment batteries already validated in developmental-psychology research, a modest
+    addition to that pilot's existing proposed design.</div>
+  </div>
+</section>
+
+<section class="module" id="p20">
+  <h2><span class="num">20</span> Geriatric Psychology: The Positivity Effect, Age-Related Emotion Regulation Improvement, and Elder Karaṇa Practice</h2>
+  <p>
+    Geriatric psychology's well-replicated "positivity effect" literature, substantially developed by Laura
+    Carstensen's socioemotional selectivity theory, documents that healthy older adults, despite frequently
+    showing declines in some cognitive domains, generally show improved rather than declining emotion
+    regulation and a documented attentional and memory bias toward positive over negative emotional
+    material relative to younger adults — a finding understood within this literature as reflecting a
+    genuine motivational shift toward emotionally meaningful, present-focused goals as perceived remaining
+    lifetime shortens, rather than a decline-based artifact.
+  </p>
+  <p>
+    This literature bears on this module's aging-population considerations distinctly from Part I's D10.5
+    dementia-focused geriatric material, which concerned cognitive-motor dual-task benefit in a
+    cognitively-impaired population specifically. This section instead concerns healthy, cognitively intact
+    older adults, where the relevant question is not remediation of decline but whether karaṇa-based
+    practice interacts productively with an already-improving, age-typical emotion-regulation profile: does
+    a population already showing the positivity-effect's documented regulatory advantage show additional,
+    measurable sahṛdaya-reception or camatkāra benefit from karaṇa-based engagement beyond what their
+    already-favorable age-typical emotion-regulation baseline would predict, offered here as
+    <span class="tag synthesis">AI Synthesis</span> extending the established positivity-effect literature
+    (<span class="tag modern">Modern Scholarship</span>) into this module's aesthetic-reception framework.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I20</div>
+    <p>
+      Do healthy older adults, tested on a future Rasa Reception Inventory (Section 5), show higher baseline
+      camatkāra/sahṛdaya-reception scores than younger adults, consistent with the positivity effect's
+      general emotion-regulation-advantage pattern, and does karaṇa-based training produce proportionally
+      larger or smaller gains in this population relative to younger cohorts, given their already-elevated
+      baseline?
+    </p>
+    <div class="rq-status">Open. Depends on the same not-yet-built instrument as several earlier questions;
+    would provide a valuable lifespan-developmental data point once available.</div>
+  </div>
+</section>
+
+<section class="module" id="p21">
+  <h2><span class="num">21</span> Organizational and Occupational Psychology: Workplace EQ Training as an Existing Comparison Class</h2>
+  <p>
+    Organizational psychology's substantial literature on workplace emotional-intelligence training
+    programs — typically delivered as short workshop-format interventions targeting Goleman-style
+    competencies (Section 2) for leadership and team-collaboration contexts — provides a large, if
+    methodologically variable, existing evidence base on training-format effectiveness that bears directly
+    on Section 17's cost-effectiveness question and on RQ I04's trainability question, from an applied,
+    real-world-delivery-format angle distinct from the controlled-laboratory framing most other sections in
+    this module have assumed.
+  </p>
+  <p>
+    This literature's most consistent finding, across multiple meta-analytic reviews of workplace EQ
+    training, is that brief, single-workshop-format interventions show meaningfully smaller and less durable
+    effects than extended, multi-session interventions with spaced practice and follow-up reinforcement — a
+    finding directly relevant to how any future karaṇa-based EQ program should be structured if workplace or
+    organizational delivery is ever considered: a single-workshop karaṇa demonstration, however
+    aesthetically compelling, would on this literature's own evidence be expected to show weak and
+    non-durable effect, while a sustained, multi-session, practice-reinforced format (structurally
+    consistent with how karaṇa training is traditionally delivered in any case, per Part II's account of
+    guru-śiṣya apprenticeship) would be expected to fare better on this literature's own effectiveness
+    criteria.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I21</div>
+    <p>
+      If a karaṇa-based EQ program were piloted in a workplace or organizational-training context
+      specifically, would its effect-size and durability profile, benchmarked against the workplace EQ-
+      training meta-analytic literature's documented dose-response relationship (session count and spacing
+      predicting effect durability), fall within the range predicted by that dose-response relationship, or
+      would karaṇa's embodied delivery format show a different dose-response curve than the predominantly
+      cognitive-discussion-format interventions that literature is mostly built from?
+    </p>
+    <div class="rq-status">Open. A distinct delivery-context question from the clinical and educational
+    contexts proposed elsewhere in this series; would require an organizational-psychology research
+    partnership not yet established.</div>
+  </div>
+</section>
+
+<section class="module" id="p22">
+  <h2><span class="num">22</span> Forensic Psychology: Emotion-Recognition Deficits in Antisocial Presentations and the Limits of This Series' Applicability</h2>
+  <p>
+    Forensic and clinical psychology's literature on psychopathy and antisocial personality presentations
+    documents specific, replicated emotion-recognition deficits — most consistently, reduced accuracy
+    recognizing fear and sadness expressions specifically, associated in some neuroimaging literature with
+    documented amygdala hypo-responsiveness — distinct in profile from both the alexithymia deficit (Section
+    6, a general internal-access difficulty) and the autism-spectrum profile (Section 12, a broader
+    social-communication difference), representing a third, mechanistically distinct emotion-recognition-
+    deficit population this module has not yet addressed.
+  </p>
+  <p>
+    This section is included specifically to state a limit on this white paper series' applicability rather
+    than to propose a straightforward extension of the karaṇa-training hypothesis into this population,
+    consistent with the clinical-caution discipline Part I's RQ52 already modeled for trauma populations:
+    the psychopathy-specific literature's documented fear/sadness recognition deficit is mechanistically
+    associated with a distinct neurodevelopmental profile that existing clinical intervention research
+    (which shows psychopathy-specific traits to be comparatively treatment-resistant relative to most other
+    clinical presentations discussed in this module) does not currently support treating as readily
+    remediable through embodied-expression training of the kind proposed elsewhere in this series, and this
+    section explicitly declines to propose a karaṇa-based intervention study for this population absent
+    considerably stronger prior evidence that embodied-expression training specifically (as opposed to
+    other, already better-studied intervention modalities) shows any documented benefit for this
+    specific deficit profile.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I22</div>
+    <p>
+      Before any karaṇa-based application to antisocial or psychopathy-spectrum populations is considered,
+      does the existing broader literature on embodied-expression and drama-therapy intervention (Part I,
+      D2.2) show any documented benefit specifically for fear/sadness recognition deficits in this
+      population, distinct from that literature's documented benefit in other clinical populations, such
+      that a karaṇa-specific extension would be warranted at all?
+    </p>
+    <div class="rq-status">Open, and treated here as a preliminary literature-review question that must be
+    answered affirmatively before any patient-facing study in this population could be ethically proposed
+    — this module takes no position on whether that prior question will resolve favorably.</div>
+  </div>
+</section>
+
+<section class="module" id="p23">
+  <h2><span class="num">23</span> Telehealth and Digital Delivery Science: Remote and Video-Mediated Karaṇa-EQ Training</h2>
+  <p>
+    Telehealth and digital-intervention delivery science, substantially matured over the past decade across
+    multiple clinical domains (documented effectiveness, with some but not universal loss of effect size
+    relative to in-person delivery, for telehealth-delivered cognitive-behavioral therapy, DBT skills groups,
+    and some movement-based interventions delivered via video), offers a directly relevant evidentiary
+    question for this module's broader research program: given that karaṇa instruction is, per Section 21
+    above, plausibly more delivery-cost-intensive than many comparison interventions, and given Part V's
+    forthcoming pedagogical-access argument, digital or telehealth delivery represents a potentially
+    consequential access-expanding mechanism this module has not yet addressed directly.
+  </p>
+  <p>
+    The specific concern this literature raises for karaṇa-based delivery, distinct from the general
+    telehealth-effectiveness question, is offered here as <span class="tag synthesis">AI Synthesis</span>:
+    video-mediated delivery necessarily reduces the spectator's embodied, live, shared-space exposure to a
+    performer's full sāttvika-bhāva signal (Part I, Section 6) and full-body kinetic anubhāva, potentially
+    degrading exactly the entrainment (Part I, D4.1) and coupled-oscillator (Part I, D9.2) mechanisms this
+    series has proposed as candidate substrates for sahṛdaya-completion specifically, in a way that might
+    not degrade a purely cognitive-discussion-format intervention (standard telehealth CBT, for instance)
+    to the same degree — meaning karaṇa-based interventions may show a larger in-person-versus-telehealth
+    effect-size gap than the general telehealth literature's average finding would predict, a specific,
+    testable prediction distinct from assuming telehealth delivery would transfer karaṇa training as
+    readily as it transfers more purely verbal/cognitive interventions.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I23</div>
+    <p>
+      Does video-mediated karaṇa-based training show a larger in-person-versus-remote effect-size gap
+      (on whichever outcome measures Sections 1 through 15 and 16 through 22 establish as relevant) than the
+      general telehealth-intervention literature's average in-person-versus-remote gap, testing whether
+      karaṇa's specific dependence on embodied, shared-space, entrainment-mediated transmission (Part I,
+      D4.1, D9.2) makes it more delivery-format-sensitive than more purely cognitive interventions?
+    </p>
+    <div class="rq-status">Open. A comparatively low-cost study to run once any in-person karaṇa-training
+    protocol from elsewhere in this series has established baseline effect sizes, since it requires only
+    adding a remote-delivery comparison arm to an already-planned study.</div>
+  </div>
+</section>
+
+<section class="module" id="p24">
+  <h2><span class="num">24</span> Psychopharmacology: Medication Effects on Emotion Recognition and Implications for Karaṇa-Training Timing</h2>
+  <p>
+    Psychopharmacology research documents that several widely prescribed medication classes have measurable,
+    replicated effects on emotion-recognition and emotion-processing performance independent of their
+    primary therapeutic indication — most consistently documented for selective serotonin reuptake
+    inhibitors (SSRIs), which several controlled studies associate with a modest but measurable blunting of
+    both negative and, in some studies, positive emotional reactivity and recognition sensitivity, a
+    finding distinct from and not fully explained by the mood improvement SSRIs are prescribed to produce,
+    and documented as well for some other medication classes relevant to several populations already
+    discussed in this module (certain antipsychotics' effects on facial-affect processing, relevant to
+    Section 10's anhedonia discussion in populations where antipsychotic medication is co-prescribed).
+  </p>
+  <p>
+    This is directly relevant to every clinical-population study this module has proposed (Sections 10, 11,
+    12, 22) in a way none of those sections' own proposed designs yet explicitly controlled for: a study
+    testing rasa-recognition or camatkāra outcomes in a medicated clinical population (the depressed
+    anhedonia sample in RQ I10, for instance) would need to account for the medication's own independent,
+    documented effect on emotion-processing sensitivity as a potential confound distinct from the clinical
+    condition itself, offered here as <span class="tag synthesis">AI Synthesis</span> flagging a methodological
+    requirement rather than proposing a new substantive hypothesis: any of this module's proposed clinical
+    studies involving psychiatric medication should report and, where feasible, statistically control for
+    specific medication class and dosage, rather than treating "depressed" or "PTSD" as an unmedicated,
+    pharmacologically neutral category.
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I24</div>
+    <p>
+      In the RQ I10 anhedonia study design specifically, does controlling for SSRI use and dosage change
+      the magnitude or significance of the predicted vibhāva/anubhāva-recognition-versus-camatkāra
+      dissociation, and would an unmedicated depressed subsample (where recruitable, and where clinically
+      appropriate given treatment-access ethical considerations) show a cleaner dissociation pattern than
+      the medicated sample?
+    </p>
+    <div class="rq-status">Open. A methodological refinement to RQ I10 rather than a standalone study;
+    flagged as a necessary design consideration before RQ I10 proceeds, not an independent research
+    question in its own right.</div>
+  </div>
+</section>
+
+<section class="module" id="p25">
+  <h2><span class="num">25</span> Grief Psychology: Complicated Grief Treatment and the Karuṇa-Rasa Witnessed-Grief Mechanism Revisited</h2>
+  <p>
+    Part I's D10.7 discussed dignity therapy and music-thanatology in the palliative-care context
+    specifically — grief anticipated at the end of life. This section treats a distinct clinical
+    population and clinical literature: complicated grief (also termed prolonged grief disorder, now
+    formally recognized in current diagnostic nomenclature), a documented clinical presentation in which
+    grief following a death fails to resolve along the trajectory most bereaved individuals show, persisting
+    with clinically significant intensity and functional impairment well beyond the period most bereavement
+    research documents as typical, with a specific, manualized, evidence-based treatment (complicated grief
+    treatment, developed substantially by Katherine Shear and colleagues) showing documented efficacy
+    superior to standard grief-focused psychotherapy in controlled trials.
+  </p>
+  <p>
+    Complicated grief treatment's specific technique of structured "revisiting" — guided, repeated,
+    therapeutically supported engagement with the narrative of the death itself, aimed at facilitating the
+    same kind of aesthetic-distance-mediated engagement-without-overwhelm this module's Section 9 already
+    discussed for DBT's distress tolerance skills — offers a third independent point of comparison for
+    Part I's Section 3.2 aesthetic-distance mechanism, distinct from both Section 9's DBT comparison and
+    Part I's D10.7 dignity-therapy comparison: complicated grief treatment's revisiting technique is
+    explicitly structured, repeated, and therapist-guided in a manner structurally closer to a rehearsed,
+    externally-directed performance practice (closer to karuṇa-rasa's own performer-training structure) than
+    either DBT's more general distress-tolerance skill-building or dignity therapy's more open-ended
+    narrative-legacy format, offered here as <span class="tag synthesis">AI Synthesis</span> building on
+    the established complicated-grief-treatment literature (<span class="tag modern">Modern Scholarship</span>).
+  </p>
+  <div class="rq-box">
+    <div class="rq-id">RQ I25</div>
+    <p>
+      Does complicated grief treatment's structured revisiting technique, when analyzed using Part I's
+      vibhāva-anubhāva-vyabhicāribhāva framework as an analytic lens rather than as an intervention to be
+      replaced, show a documentable structural correspondence to how karuṇa-rasa performance is
+      traditionally rehearsed and delivered (repeated, structured, guided exposure to a fixed narrative of
+      loss under expert supervision), and would this correspondence support developing a karuṇa-rasa-
+      informed adjunct module to standard complicated grief treatment, tested against standard complicated
+      grief treatment alone using its own already-validated outcome measures (the Inventory of Complicated
+      Grief)?
+    </p>
+    <div class="rq-status">Open. A clinically grounded extension distinct from Part I's D10.7 clinician-
+    training-focused proposal; would require partnership with complicated-grief-treatment clinical
+    researchers and careful attention to this population's genuine clinical vulnerability, following the
+    same population-specific caution this series has applied to trauma (Part I, RQ52) and depression
+    (Section 10 above) populations throughout.</div>
+  </div>
+</section>
+
+<section class="module" id="synth3">
+  <h2><span class="num">26</span> Synthesis: What Fifteen Psychological and Medical Literatures Converge On, and What They Leave Unbuilt</h2>
+  <p>
+    Read across all fifteen sections together, a specific pattern emerges distinct from the pattern Part I's
+    nine-domain appendix identified (that mechanism-and-process domains converged more strongly than
+    cosmological-scale domains): here, the pattern concerns instrumentation rather than mechanism. Sections
+    1 through 4 (ability model, mixed model, Bar-On model, trait/ability distinction) each found a genuine,
+    specifiable structural resonance between a classical construct and a modern EQ framework, but each
+    resonance terminated at the same wall — no existing instrument was built to measure the specific,
+    aesthetic-reception-mediated version of the construct this white paper series is actually interested in.
+    Section 5's consolidation made this gap explicit and named it as the single highest-leverage missing
+    piece in the entire research program this module and Part I together have proposed. Sections 6 through
+    12 (alexithymia, attachment theory, DBT's two modules, mood disorders, PTSD, autism-spectrum populations)
+    each identified a specific clinical population or clinical framework where the classical material's
+    internal logic generates a genuinely novel, falsifiable, clinically well-grounded hypothesis — arguably
+    the most scientifically productive stretch of this module, because clinical populations with documented,
+    specific deficits (alexithymia's internal-access deficit, anhedonia's reward-circuit deficit, PTSD's
+    numbing, autism-spectrum communication differences) offer sharper, more dissociable tests of the
+    classical model's specific claims than general-population studies alone would. Sections 13 through 15
+    (flow, health-behavior mediation, medical-education empathy erosion) each extended the series into
+    applied domains — positive psychology, preventive health behavior, and professional training — where
+    the classical framework's practical utility, rather than its scientific validation alone, becomes the
+    operative question.
+  </p>
+  <p>
+    What this module does not do, and should not be read as doing, is establish that any of these fifteen
+    comparisons is confirmed. Every section has named a specific, falsifiable research question; none of
+    those questions has been answered. Consistent with Part I's Section 8.3 caution and Part I's D10 medical-
+    module discipline, this module's contribution is precision, not confirmation: fifteen previously diffuse
+    or unexamined potential convergences between the karaṇa-rasa system and modern psychological/medical
+    science have each been sharpened into a specific, testable hypothesis with a named population, a named
+    instrument (existing or proposed), and a stated evidentiary bar, so that whichever of these fifteen
+    lines of inquiry this platform or another research group eventually pursues, it can proceed from a
+    precisely specified starting point rather than from a loose family resemblance.
+  </p>
+  <h3>16.1 A Single Priority Recommendation, Consistent With This Series' Standing Practice</h3>
+  <p>
+    Following the same priority-ordering discipline Part I's Sections 10.3 and 15.4 established for their
+    own registers, this module identifies RQ I05 — the Rasa Reception Inventory's pilot validation — as the
+    single highest-priority next step arising from this entire module, ahead of every clinically oriented
+    proposal in Sections 6 through 15, for a specific reason distinct from those studies' own individual
+    merit: nearly every other question in this module (RQ I01, I03, I04, I05 itself, I07, I09's partial
+    dependence, I13) either directly requires or would be substantially strengthened by a validated
+    aesthetic-reception measure that currently does not exist. Building that instrument first, even in
+    modest pilot form, would convert this module's fifteen separately promising but individually
+    instrument-starved research questions into a coordinated, executable program in the way Part I's
+    Section 10.3 and 15.4 already modeled for their own respective registers.
+  </p>
+</section>
+
+</main>
+
+<footer class="notes">
+  <h2>Working Bibliography — Part III</h2>
+  <ol>
+    <li><strong>John Mayer, Peter Salovey, and David Caruso</strong>, the four-branch ability model of
+    emotional intelligence and the MSCEIT instrument, informing Section 1 and the instrumentation survey in
+    Section 5.</li>
+    <li><strong>Daniel Goleman</strong>, the mixed/competency model of emotional intelligence and its
+    academic reception and critique, informing Section 2.</li>
+    <li><strong>Reuven Bar-On</strong>, the emotional-social intelligence model and the EQ-i/EQ-i 2.0
+    instrument, informing Section 3.</li>
+    <li><strong>K. V. Petrides</strong>, the trait emotional intelligence framework and the TEIQue
+    instrument, informing Section 4 and the instrumentation survey in Section 5.</li>
+    <li><strong>Toronto Alexithymia Scale (TAS-20) literature</strong> and the broader clinical alexithymia
+    construct, informing Section 6.</li>
+    <li><strong>John Bowlby, Mary Ainsworth, and Peter Fonagy</strong>, attachment theory, affect mirroring,
+    and mentalization-based treatment, informing Section 7.</li>
+    <li><strong>Marsha Linehan</strong>, dialectical behavior therapy's Emotion Regulation and Distress
+    Tolerance modules, informing Sections 8 and 9.</li>
+    <li><strong>Diego Pizzagalli</strong> and the broader anhedonia and reward-circuit depression
+    literature, informing Section 10.</li>
+    <li><strong>Stephen Porges's polyvagal theory</strong> (cited with the same methodological caution
+    applied in Part I's D10.4) and the PTSD emotional-numbing literature, informing Section 11.</li>
+    <li><strong>Autism-spectrum social-communication intervention literature</strong>, drawing on
+    occupational-therapy and speech-language-pathology research on structured movement intervention,
+    informing Section 12.</li>
+    <li><strong>Mihaly Csikszentmihalyi</strong>, flow-state research within positive psychology, informing
+    Section 13.</li>
+    <li><strong>Health psychology's EQ-and-physical-health meta-analytic literature</strong>, informing
+    Section 14, read alongside Part I's D10.2 psychoneuroimmunology material as a distinct, behaviorally
+    mediated complement to that more directly physiological framing.</li>
+    <li><strong>Mohammadreza Hojat</strong> and the Jefferson Scale of Empathy longitudinal medical-
+    education literature, informing Section 15, read alongside Part I's Section 10.8 standardized-patient
+    discussion as a distinct, trainee-outcome-focused complement to that curriculum-design-focused
+    treatment.</li>
+    <li><strong>Cross-references within the Cultural Musings platform.</strong> This module assumes but does
+    not reproduce Part I's doctrinal groundwork and Part I's nine-domain and tenth-domain appendices,
+    particularly D1 (neuroscience), D2 (clinical psychology), and D10 (medical sciences), which this module
+    deliberately extends rather than repeats; it also assumes Part II's historical-transmission argument,
+    particularly the finding (Part II, Section 15) that the karaṇa system's own modern pedagogical
+    marginality may reflect ordinary technical supersession rather than suppression, a finding this module's
+    psychological comparisons neither confirm nor depend upon.</li>
+  </ol>
+
+  <h2 style="margin-top:40px;">Glossary of Terms Introduced in Part III</h2>
+  <table class="compare" style="margin-top:12px;">
+    <tr><th>Term</th><th>Working definition as used in this module</th></tr>
+    <tr><td>Ability EI</td><td>Emotional intelligence modeled as a genuine cognitive ability, measured by performance tasks with objectively scoreable answers (Mayer-Salovey-Caruso, Section 1).</td></tr>
+    <tr><td>Mixed/competency model</td><td>Goleman's framework combining cognitive-ability elements with personality-trait and motivational elements under a single EQ label (Section 2).</td></tr>
+    <tr><td>Trait EI</td><td>Emotional intelligence modeled as a self-perceived, personality-adjacent disposition, measured by self-report instruments such as the TEIQue (Section 4).</td></tr>
+    <tr><td>Rasa Reception Inventory (RRI)</td><td>This white paper series' own proposed, not-yet-built psychometric instrument for measuring aesthetic-reception (sahṛdaya) capacity specifically (Section 5).</td></tr>
+    <tr><td>Alexithymia</td><td>A dimensional clinical trait involving marked difficulty identifying and describing one's own emotions, with reduced internal affective attention (Section 6).</td></tr>
+    <tr><td>Mentalization</td><td>The capacity to understand one's own and others' behavior in terms of underlying mental and emotional states, developmentally shaped by early caregiver affect-mirroring quality (Section 7).</td></tr>
+    <tr><td>DBT Emotion Regulation module</td><td>A manualized dialectical behavior therapy skill set including "check the facts" and "opposite action," aimed at calibrating expressed emotional intensity to situational warrant (Section 8).</td></tr>
+    <tr><td>DBT Distress Tolerance module</td><td>A manualized skill set for remaining engaged with, rather than avoidant of or overwhelmed by, an intense emotional state (Section 9).</td></tr>
+    <tr><td>Anhedonia</td><td>A clinically significant reduced capacity to experience pleasure, mechanistically associated with blunted reward-circuit response, distinct from PTSD-related emotional numbing (Section 10).</td></tr>
+    <tr><td>Emotional numbing (PTSD)</td><td>A documented PTSD symptom-cluster feature involving broad reduction in emotional experience and expression, mechanistically distinct from anhedonia (Section 11).</td></tr>
+    <tr><td>Flow state</td><td>A well-replicated positive-psychology construct describing complete absorption in an activity under conditions of well-matched challenge and skill (Section 13).</td></tr>
+    <tr><td>Empathy erosion (medical education)</td><td>The documented, longitudinally tracked decline in measured clinical empathy across medical training and residency (Section 15).</td></tr>
+  </table>
+
+  <h2 style="margin-top:40px;">Consolidated Research Register — Part III</h2>
+  <p style="color:var(--parchment-dim); font-size:16px;">
+    Fifteen open questions, numbered I01 through I15 to distinguish this module's register from Part I's
+    RQ01&ndash;RQ60 and Part II's H01&ndash;H15. Consolidated here for visibility; see each section above
+    for the complete question and status.
+  </p>
+  <ol>
+    <li>RQ I01 — Testing karaṇa-based stimuli against standard MSCEIT emotion-perception ability (Section 1)</li>
+    <li>RQ I02 — Discriminant validity of the doṣa/guṇa taxonomy against the Big Five (Section 2)</li>
+    <li>RQ I03 — EQ-i interpersonal subscale as a candidate proxy for sahṛdaya-hood (Section 3)</li>
+    <li>RQ I04 — Whether sahṛdaya-hood behaves as trait-like or ability-like under training (Section 4)</li>
+    <li>RQ I05 — Pilot validation of a proposed Rasa Reception Inventory (Section 5)</li>
+    <li>RQ I06 — Alexithymia scores predicting reduced rasa-completion (Section 6)</li>
+    <li>RQ I07 — Adult mentalization capacity as a rate-limiting factor on sahṛdaya trainability (Section 7)</li>
+    <li>RQ I08 — Doṣa-informed karaṇa protocol against standard DBT Emotion Regulation on the DERS (Section 8)</li>
+    <li>RQ I09 — Physiological comparison of DBT distress tolerance versus sahṛdaya aesthetic distance (Section 9)</li>
+    <li>RQ I10 — Testing the predicted anhedonia/camatkāra dissociation in a clinical depression sample (Section 10)</li>
+    <li>RQ I11 — Sāttvika-bhāva observation as a differential marker between PTSD numbing and anhedonia (Section 11)</li>
+    <li>RQ I12 — Structured karaṇa-based intervention for autism-spectrum social-communication outcomes (Section 12)</li>
+    <li>RQ I13 — Whether camatkāra is flow-adjacent or a distinct construct in spectators (Section 13)</li>
+    <li>RQ I14 — Full mediation-model test of karaṇa training's health-behavior and physiological pathway (Section 14)</li>
+    <li>RQ I15 — A doṣa-informed calibration-monitoring module against empathy erosion in medical training (Section 15)</li>
+  </ol>
+
+  <h2 style="margin-top:40px;">Series Roadmap, Continued</h2>
+  <h3 style="color:var(--gold); font-family:'Cinzel',serif; font-size:17px; margin-top:28px;">Part IV — Neuroscientific / Somatic</h3>
+  <p style="color:var(--parchment-dim); font-size:16px;">
+    Will take up the physiological and neural-mechanism questions this module deliberately left to it —
+    RQ I06's and RQ I11's physiological measurement components, RQ I09's mechanism-dissociation question, and
+    RQ I10's reward-circuit prediction — extending Part I's D1 and D10 appendices with the same instrument-
+    building discipline this module applied to the psychological literature specifically.
+  </p>
+  <h3 style="color:var(--gold); font-family:'Cinzel',serif; font-size:17px; margin-top:28px;">Part V — Educational / Pedagogical Loss</h3>
+  <p style="color:var(--parchment-dim); font-size:16px;">
+    Will need to engage this module's Section 15 medical-education finding directly alongside Part II's
+    Section 12 general-education argument, since both concern how professional and general curricula shape
+    emotional-competency outcomes, one specifically (medical training) and one generally (all schooling).
+  </p>
+</footer>
+
+</body>
+</html>
